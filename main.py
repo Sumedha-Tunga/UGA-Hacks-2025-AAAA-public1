@@ -40,7 +40,7 @@ while running:
         selected = True
   # Decision Tree Code Starts Here
   if selected == True:
-    if (currentLocation == "home" & index == 0):
+    if (currentLocation == "home" and index == 0):
       currentLocation == "beginningLocation"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n" 
