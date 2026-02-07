@@ -62,13 +62,20 @@ while running:
     elif (currentLocation == "Sanford Stadium" and index == 0):
       currentLocation = "airport"
       index = 0
+      wizard.mana = 0
+      wizard.hp = 1
       gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
       choiceText = ("Take a car to The Convention", "Walk all the way to the GWCC")
     elif (currentLocation == "airport" and index == 0):
       currentLocation = "The Convention"
       index = 0
-      gameText = "You drive to the convention and have an amazing time before heading back to your world. YOU WIN!"
-      choiceText = ("Exit")
+      traffic = random.randint(0, 100)
+      if (traffic <= 5):
+        gameText = "You drive to the convention using inner roads and make it to THE Convention in 20 minutes and have a great time. YOU WIN!"
+        choiceText = ("Exit")
+      elif (traffic > 5):
+        gameText = "You take an exit because the inner roads to the convention center are blocked off, but the route you take gets you SO STUCK in I-75/I-85 merger traffic that you miss THE Convention altogether. YOU LOSE."
+        choiceText = ("Exit")
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
