@@ -43,14 +43,14 @@ while running:
   lines = gameText.split('\n')
   for i, line in enumerate(lines):
     gameTextSurface = font.render(line, True, (0, 0, 0))
-    screen.blit(gameTextSurface, (textBox.x, textBox.y + i * font.get_height()))
+    screen.blit(gameTextSurface, (textBox.x + 10, textBox.y + 10 + i * font.get_height()))
   lines = choiceText.split('\n')
   for i, line in enumerate(lines):
-    color = (50, 50, 50)
+    color = (100, 100, 100)
     if i == index:
       color = (0, 0, 0)
-    choiceTextSurface = font.render(line, True, (50, 50, 50))
-    screen.blit(choiceTextSurface, (decisionBox.x, decisionBox.y + i * font.get_height()))
+    choiceTextSurface = font.render("> " + line, True, color)
+    screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
   # Update display
   pygame.display.flip()
 pygame.quit
