@@ -63,12 +63,12 @@ while running:
       gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
       choiceText = "Take a car to The Convention\nWalk all the way to the GWCC"
     if (currentLocation == "airport" and index == 0):
-      currentLocation = ""
-      gameText = ""
-      choiceText = ""
+      currentLocation = "The Convention"
+      gameText = "You made it to the convention and have an amazing time before heading back to your world. YOU WIN!"
+      choiceText = "Exit"
     if (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
-      gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
+      gameText = "You have "
     if (currentLocation == "amc" and index == 0):
       currentLocation = ""
       gameText = ""
