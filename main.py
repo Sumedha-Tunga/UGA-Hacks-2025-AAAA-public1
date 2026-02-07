@@ -34,13 +34,13 @@ while running:
   pygame.draw.rect(screen, (255, 255, 255), imageBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), decisionBox, 2)
   # Handle text newlines. Render text.
-  lines = gameText.splitlines()
+  lines = gameText.split('\n')
   for i, line in enumerate(lines):
-    gameTextSurface = font.render(gameText, True, (0, 0, 0))
+    gameTextSurface = font.render(line, True, (0, 0, 0))
     screen.blit(gameTextSurface, (textBox.x, textBox.y + i * font.get_height()))
-  lines = choiceText.splitlines()
+  lines = choiceText.split('\n')
   for i, line in enumerate(lines):
-    choiceTextSurface = font.render(choiceText, True, (0, 0, 0))
+    choiceTextSurface = font.render(line, True, (0, 0, 0))
     screen.blit(choiceTextSurface, (decisionBox.x, decisionBox.y + i * font.get_height()))
   # Update display
   pygame.display.flip()
