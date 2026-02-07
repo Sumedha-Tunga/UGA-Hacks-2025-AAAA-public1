@@ -1,5 +1,7 @@
 import pygame
 import sys
+import assets
+
 from pygame.locals import *
 pygame.init
 screen = pygame.display.set_mode((720, 720))
