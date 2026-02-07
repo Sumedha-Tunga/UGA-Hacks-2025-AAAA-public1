@@ -13,8 +13,8 @@ pygame.display.set_caption("THE LOST CITY OF ATLANTA")
 index = 0
 # String vars for game state
 currentLocation = "home"
-gameText = "You are in a forest.\nThis is the game text."
-choiceText = "> Reference\n> Of\n> Four\n> Lines"
+gameText = "Welcome to The Lost City of Atlanta"
+choiceText = "Start\nQuit"
 selected = False
 index = 0
 # Limit FPS for better performance
