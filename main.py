@@ -45,7 +45,7 @@ while running:
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n" 
       "Ahead of you are 3 paths, which would you like to go through")
-      choiceText = 
+      choiceText = "Enchanted Forest\nPeaceful Meadow\nBurning Pit"
     if (currentLocation == "beginningLocation" & index == 0):
       currentLocation == "forest"
       gameText = "You have entered the Enchanted Forest of "
