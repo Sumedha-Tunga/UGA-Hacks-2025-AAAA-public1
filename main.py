@@ -51,7 +51,7 @@ while running:
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
-      "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n" 
+      "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n"
       "Ahead of you are 3 paths, which would you like to go through")
       choiceText = "Enchanted Forest\nPeaceful Meadow\nBurning Pit"
     if (currentLocation == "home" and index == 1):
@@ -94,7 +94,10 @@ while running:
   imageSurface = pygame.image.load(currentImage).convert_alpha()
   resizedImage = pygame.transform.scale(imageSurface, (imageBox.width, imageBox.height))
   screen.blit(resizedImage, imageBox.topleft)
-  wizardSurface = pygame.image.load("wizard.png").convert_alpha()
+  if (wizard.hat):
+    wizardSurface = pygame.image.load("wizardhat.png").convert_alpha()
+  else:
+    wizardSurface = pygame.image.load("wizard.png").convert_alpha()
   resizedWizard = pygame.transform.scale(wizardSurface, (wizardBox.width, wizardBox.height))
   screen.blit(resizedWizard, wizardBox.topleft)
   # Update display
