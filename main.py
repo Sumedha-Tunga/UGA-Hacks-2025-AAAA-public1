@@ -43,8 +43,8 @@ while running:
       gameText = "Welcome to The Lost City of Atlanta"
       choiceText = "Start\nQuit"
     if (currentLocation == "beginningLocation"):
-      gameText = "Hello Young Wizard, you have mysteriously appeared in the modern world" + 
-      "and are on a journey to reach the wzard convention in the Lost City of"
+      gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world"
+      "and are on a journey to reach the wzard convention in the Lost City of")
     if (currentLocation == "forest"):
       gameText = "You have entered the Enchanted Forest of "
   # Decision Tree Code Ends Here
