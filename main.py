@@ -1,5 +1,6 @@
 import pygame
 import sys
+import random
 import imageDict
 # TODO: import assets
 from pygame.locals import *
@@ -47,18 +48,18 @@ while running:
   # Decision Tree Code Starts Here
   if selected == True:
     if (currentLocation == "home" and index == 0):
-      currentLocation == "beginningLocation"
+      currentLocation = "beginningLocation"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n" 
       "Ahead of you are 3 paths, which would you like to go through")
       choiceText = "Enchanted Forest\nPeaceful Meadow\nBurning Pit"
-    if (currentLocation == "beginningLocation" & index == 0):
+    if (currentLocation == "beginningLocation" and index == 0):
       currentLocation = "forest"
       gameText = "You have entered the Enchanted Forest"
-    if (currentLocation == "beginningLocation" & index == 1):
+    if (currentLocation == "beginningLocation" and index == 1):
       currentLocation = "meadow"
-      gameText = "You have entered the Peaceful Meadow\n"
-    if (currentLocation == "beginningLocation" & index == 2):
+      gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice you're vision start to fade and you collapse"
+    if (currentLocation == "beginningLocation" and index == 2):
       currentLocation = "pit"
       gameText = "You have entered the Burning Pit\nYou jump into the pit and die a miserable death.\nI'm not sure what you were expecting"
       choiceText = "Restart\nQuit"
@@ -95,3 +96,4 @@ while running:
   FPS.tick(30)
 pygame.quit
 sys.exit()
+
