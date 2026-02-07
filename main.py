@@ -53,6 +53,8 @@ while running:
       "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n" 
       "Ahead of you are 3 paths, which would you like to go through")
       choiceText = "Enchanted Forest\nPeaceful Meadow\nBurning Pit"
+    if (currentLocation == "home" and index == 0):
+      running = False
     if (currentLocation == "beginningLocation" and index == 0):
       currentLocation = "forest"
       gameText = "You have entered the Enchanted Forest"
