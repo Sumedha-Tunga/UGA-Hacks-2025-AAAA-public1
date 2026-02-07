@@ -89,7 +89,7 @@ while running:
   # Render images
     currentImage = imageDict.images[currentLocation]
     imageSurface = pygame.image.load(currentImage).convert_alpha()
-    resizedImage = pygame.transform.scale(currentImage, (imageBox.width, imageBox.height))
+    resizedImage = pygame.transform.scale(imageSurface, (imageBox.width, imageBox.height))
     screen.blit(resizedImage, imageBox.topleft)
   # Update display
   pygame.display.flip()
