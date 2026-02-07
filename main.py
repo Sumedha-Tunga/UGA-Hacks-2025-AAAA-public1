@@ -17,9 +17,10 @@ gameText = "Welcome to The Lost City of Atlanta"
 choiceText = "Start\nQuit"
 selected = False
 index = 0
-# Limit FPS for better performance
+# Limit FPS and input for better performance
 FPS = pygame.time.Clock()
 FPS.tick(30)
+pygame.key.set_repeat(200, 150)
 # Game loop
 running = True
 while running:
