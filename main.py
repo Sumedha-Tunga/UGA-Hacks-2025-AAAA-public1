@@ -110,7 +110,7 @@ while running:
   else:
     pygame.draw.rect(screen, (220, 220, 220), statBox)
   pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
-  statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
+  statTextSurface = font.render(("Mana: ", str(wizard.mana), ", HP: ", str(wizard.hp)), True, (0, 0, 0))
   screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Update display
   pygame.display.flip()
