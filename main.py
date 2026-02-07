@@ -24,7 +24,7 @@ index = 0
 # String vars for game state
 currentLocation = "home"
 gameText = "Welcome to The Lost City of Atlanta"
-choiceText = "Start\nQuit"
+choiceText = ("Start", "Quit")
 selected = False
 index = 0
 # Limit FPS and input for better performance
@@ -43,7 +43,7 @@ while running:
         if index > 0:
           index -= 1
       if event.key == pygame.K_DOWN:
-        if index < len(choiceText.split('\n')) - 1:
+        if index < len(choiceText) - 1:
           index += 1
       if event.key == pygame.K_RETURN:
         selected = True
@@ -63,17 +63,17 @@ while running:
       currentLocation = "airport"
       index = 0
       gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
-      choiceText = "Take a car to The Convention", "Walk all the way to the GWCC"
+      choiceText = ("Take a car to The Convention", "Walk all the way to the GWCC")
     elif (currentLocation == "airport" and index == 0):
       currentLocation = "The Convention"
       index = 0
       gameText = "You drive to the convention and have an amazing time before heading back to your world. YOU WIN!"
-      choiceText = "Exit"
+      choiceText = ("Exit")
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
       gameText = "You walk to the convention and have an amazing time before heading back to your world. YOU WIN!"
-      choiceText = "Exit"
+      choiceText = ("Exit")
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
