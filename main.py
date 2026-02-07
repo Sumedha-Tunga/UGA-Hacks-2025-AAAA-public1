@@ -100,9 +100,9 @@ while running:
   resizedImage = pygame.transform.scale(imageSurface, (imageBox.width, imageBox.height))
   screen.blit(resizedImage, imageBox.topleft)
   if (wizard.hat):
-    wizardSurface = pygame.image.load("wizardhat.png").convert_alpha()
+    wizardSurface = pygame.image.load("wizardhat.jpg").convert_alpha()
   else:
-    wizardSurface = pygame.image.load("wizard.png").convert_alpha()
+    wizardSurface = pygame.image.load("wizard.jpg").convert_alpha()
   resizedWizard = pygame.transform.scale(wizardSurface, (wizardBox.width, wizardBox.height))
   screen.blit(resizedWizard, wizardBox.topleft)
   # Update display
