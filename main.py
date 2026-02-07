@@ -1,5 +1,6 @@
 import pygame
 import sys
+import imageDict
 # TODO: import assets
 from pygame.locals import *
 pygame.init()
@@ -19,7 +20,6 @@ selected = False
 index = 0
 # Limit FPS and input for better performance
 FPS = pygame.time.Clock()
-FPS.tick(30)
 pygame.key.set_repeat(200, 150)
 # Game loop
 running = True
@@ -79,7 +79,13 @@ while running:
       prefix = "> "
     choiceTextSurface = font.render(prefix + line, True, color)
     screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
+#  # Render images
+#    currentImage = images[currentLocation]
+#    imageSurface = pygame.image.load(currentImage).convert_alpha()
+#    resizedImage = pygame.transform.scale(currentImage, (imageBox.width, imageBox.height))
+#    screen.blit(resizedImage, imageBox.topleft)
   # Update display
   pygame.display.flip()
+  FPS.tick(30)
 pygame.quit
 sys.exit()
