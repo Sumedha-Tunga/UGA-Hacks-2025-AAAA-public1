@@ -77,7 +77,8 @@ while running:
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
-      gameText = "You watch a Harry Potter movie and have a great time "
+      gameText = "You watch a Harry Potter movie and are deeply dissapointed at humans' knowledge of wizard history"
+      choiceText = ("")
     elif (currentLocation == "amc" and index == 0):
       currentLocation = ""
       index = 0
