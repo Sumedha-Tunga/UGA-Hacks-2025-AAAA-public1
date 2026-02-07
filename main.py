@@ -10,8 +10,9 @@ textBox = pygame.Rect(10, 10, 700, 140)
 imageBox = pygame.Rect(10, 160, 700, 380)
 decisionBox = pygame.Rect(10, 550, 700, 160)
 pygame.display.set_caption("THE LOST CITY OF ATLANTA")
-index = 0;
-# Declare text strings.
+index = 0
+# String vars for game state
+currentLocation = "home"
 gameText = "You are in a forest.\nThis is the game text."
 choiceText = "> Reference\n> Of\n> Four\n> Lines"
 # Limit FPS for better performance
@@ -26,7 +27,9 @@ while running:
       running = False
   # Choice index / input handling.
   # Decision Tree Code Starts Here
-  
+  if (currentLocation == "home"):
+    gameText = "Welcome to The Lost City of Atlanta"
+    choiceText = "Start\nQuit"
   # Decision Tree Code Ends Here
   screen.fill((0,0,0))
   # Draw all relevant rectangles.
