@@ -108,14 +108,15 @@ while running:
   for i, line in enumerate(lines):
     gameTextSurface = font.render(line, True, (0, 0, 0))
     screen.blit(gameTextSurface, (textBox.x + 10, textBox.y + 10 + i * font.get_height()))
-  for i, line in enumerate(choiceText):
-    color = (100, 100, 100)
-    prefix = "  "
-    if i == index:
-      color = (0, 0, 0)
-      prefix = "> "
-    choiceTextSurface = font.render(prefix + line, True, color)
-    screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
+  y_offset = 0
+for i, choice in enumerate(choiceText):
+  sublines = choice.split("\n")
+  for j, sub in enumerate(sublines):
+      color = (0, 0, 0) if i == index else (100, 100, 100)
+      prefix = "> " if i == index and j == 0 else "  "
+      surface = font.render(prefix + sub, True, color)
+      screen.blit(surface, (decisionBox.x + 10, decisionBox.y + 10 + y_offset))
+      y_offset += font.get_height()
   # Render images
   currentImage = imageDict.images[currentLocation]
   imageSurface = pygame.image.load(currentImage).convert_alpha()
