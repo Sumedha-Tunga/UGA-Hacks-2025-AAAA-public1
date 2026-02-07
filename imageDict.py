@@ -1,6 +1,8 @@
 images = {
-  "wizard": "wizard.jpg",
-  "wizardhat": "wizardhat.jpg",
-  "home" : "home.png",
-  "airport" : "airport.png"
+  "wizard": "wizard.png",
+  "wizardhat": "wizardhat.png",
+  "home": "home.png",
+  "Sanford Stadium": "sanford.png",
+  "airport": "airport.png",
+  "amc": "amc.png"
 }
