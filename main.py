@@ -54,7 +54,8 @@ while running:
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
       "Ahead of you are 2 choices, which would you like to choose")
-      choiceText = "Use 5 mana and reduce HP to 1 to go to Athen's Ben Epps Airport to fly a plane to Atlanta's Hartsfield-Jackson International Airport \nPeaceful Meadow\nBurning Pit"
+      choiceText = ("Use 5 mana and reduce HP to 1 to go to Athen's Ben Epps Airport to fly a plane to Atlanta's Hartsfield-Jackson International Airport \n"
+      "Walk all the way to the AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie")
     if (currentLocation == "home" and index == 1):
       running = False
     if (currentLocation == "Sanford Stadium" and index == 0):
@@ -64,10 +65,10 @@ while running:
     if (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
-    if (currentLocation == "amc" and index == 2):
-      currentLocation = "pit"
-      gameText = "You have entered the Burning Pit\nYou jump into the pit and die a miserable death.\nI'm not sure what you were expecting"
-      choiceText = "Restart\nQuit"
+    if (currentLocation == "amc" and index == 0):
+      currentLocation = ""
+      gameText = ""
+      choiceText = ""
   # Decision Tree Code Ends Here
   screen.fill((0,0,0))
   # Draw all relevant rectangles.
