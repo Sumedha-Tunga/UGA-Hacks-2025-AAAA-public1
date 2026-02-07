@@ -2,7 +2,7 @@ import pygame
 import sys
 import random
 import imageDict
-# TODO: import assets
+import wizard
 from pygame.locals import *
 pygame.init()
 # Set up pygame variables and display elements
@@ -11,10 +11,12 @@ screen = pygame.display.set_mode((720, 720))
 textBox = pygame.Rect(10, 10, 700, 140)
 imageBox = pygame.Rect(10, 160, 700, 380)
 decisionBox = pygame.Rect(10, 550, 700, 160)
+wizardBox = pygame.Rect(10, 330, 50, 50)
+statBox = pygame.Rect(480, 160, 230, 50)
 pygame.display.set_caption("THE LOST CITY OF ATLANTA")
 def manaPopup():
   popupBox = pygame.Rect(30, 180, 660, 340)
-  choiceTextSurface = font.render("Not enough Mana!", True, color)
+  manaSurface = font.render("Not enough Mana!", True, color)
   screen.blit(manaSurface, (popupBox.x + 10, popupBox.y + 10))
   pygame.display.flip()
   pygame.time.wait(5)
@@ -50,18 +52,19 @@ while running:
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
-      "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n" 
-      "Ahead of you are 3 paths, which would you like to go through")
-      choiceText = "Enchanted Forest\nPeaceful Meadow\nBurning Pit"
+      "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
+      "Ahead of you are 2 choices, which would you like to choose")
+      choiceText = "Use 5 mana and reduce HP to 1 to go to Athen's Ben Epps Airport to fly a plane to Atlanta's Hartsfield-Jackson International Airport \nPeaceful Meadow\nBurning Pit"
     if (currentLocation == "home" and index == 1):
       running = False
     if (currentLocation == "Sanford Stadium" and index == 0):
-      currentLocation = "forest"
-      gameText = "You have entered the Enchanted Forest"
+      currentLocation = "airport"
+      gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
+      choiceText = "Take a car to The Convention\nWalk all the way to the GWCC"
     if (currentLocation == "Sanford Stadium" and index == 1):
-      currentLocation = "meadow"
-      gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice you're vision start to fade and you collapse"
-    if (currentLocation == "Sanford Stadium" and index == 2):
+      currentLocation = "amc"
+      gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
+    if (currentLocation == "amc" and index == 2):
       currentLocation = "pit"
       gameText = "You have entered the Burning Pit\nYou jump into the pit and die a miserable death.\nI'm not sure what you were expecting"
       choiceText = "Restart\nQuit"
@@ -89,10 +92,26 @@ while running:
     choiceTextSurface = font.render(prefix + line, True, color)
     screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
   # Render images
-    currentImage = imageDict.images[currentLocation]
-    imageSurface = pygame.image.load(currentImage).convert_alpha()
-    resizedImage = pygame.transform.scale(imageSurface, (imageBox.width, imageBox.height))
-    screen.blit(resizedImage, imageBox.topleft)
+  currentImage = imageDict.images[currentLocation]
+  imageSurface = pygame.image.load(currentImage).convert_alpha()
+  resizedImage = pygame.transform.scale(imageSurface, (imageBox.width, imageBox.height))
+  screen.blit(resizedImage, imageBox.topleft)
+  if (wizard.hat):
+    wizardSurface = pygame.image.load("wizardhat.jpg").convert_alpha()
+  else:
+    wizardSurface = pygame.image.load("wizard.jpg").convert_alpha()
+  resizedWizard = pygame.transform.scale(wizardSurface, (wizardBox.width, wizardBox.height))
+  screen.blit(resizedWizard, wizardBox.topleft)
+  # Stat box
+  if (currentLocation == "home"):
+    wizard.mana = 5;
+    wizard.hat = False
+    wizard.hp = 100
+  else:
+    pygame.draw.rect(screen, (220, 220, 220), statBox)
+  pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
+  statTextSurface = font.render(("Mana: ", str(wizard.mana), ", HP: ", str(wizard.hp)), True, (0, 0, 0))
+  screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Update display
   pygame.display.flip()
   FPS.tick(30)
