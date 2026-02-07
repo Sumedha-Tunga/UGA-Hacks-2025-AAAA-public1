@@ -63,7 +63,7 @@ while running:
       
     if (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "meadow"
-      gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice you're vision start to fade and you collapse"
+      gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
     if (currentLocation == "Sanford Stadium" and index == 2):
       currentLocation = "pit"
       gameText = "You have entered the Burning Pit\nYou jump into the pit and die a miserable death.\nI'm not sure what you were expecting"
