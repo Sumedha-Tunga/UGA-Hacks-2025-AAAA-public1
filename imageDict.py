@@ -1,0 +1,3 @@
+images = {
+  "home" : "home.png"
+}
