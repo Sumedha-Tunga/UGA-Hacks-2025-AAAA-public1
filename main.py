@@ -12,7 +12,7 @@ textBox = pygame.Rect(10, 10, 700, 140)
 imageBox = pygame.Rect(10, 160, 700, 380)
 decisionBox = pygame.Rect(10, 550, 700, 160)
 wizardBox = pygame.Rect(10, 330, 50, 50)
-statBox = pygame.Rect(640, 160, 30, 20)
+statBox = pygame.Rect(480, 160, 230, 50)
 pygame.display.set_caption("THE LOST CITY OF ATLANTA")
 def manaPopup():
   popupBox = pygame.Rect(30, 180, 660, 340)
@@ -73,11 +73,9 @@ while running:
   pygame.draw.rect(screen, (220, 220, 220), textBox)
   pygame.draw.rect(screen, (220, 220, 220), imageBox)
   pygame.draw.rect(screen, (220, 220, 220), decisionBox)
-  pygame.draw.rect(screen, (220, 220, 220), statBox)
   pygame.draw.rect(screen, (255, 255, 255), textBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), imageBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), decisionBox, 2)
-  pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
   # Handle text newlines. Render text.
   lines = gameText.split('\n')
   for i, line in enumerate(lines):
@@ -92,8 +90,6 @@ while running:
       prefix = "> "
     choiceTextSurface = font.render(prefix + line, True, color)
     screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
-  statTextSurface = font.render(("Mana: ", wizard.mana, "HP: ", wizard.hp), True, color)
-  screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Render images
   currentImage = imageDict.images[currentLocation]
   imageSurface = pygame.image.load(currentImage).convert_alpha()
@@ -105,6 +101,11 @@ while running:
     wizardSurface = pygame.image.load("wizard.jpg").convert_alpha()
   resizedWizard = pygame.transform.scale(wizardSurface, (wizardBox.width, wizardBox.height))
   screen.blit(resizedWizard, wizardBox.topleft)
+  # Stat box
+  pygame.draw.rect(screen, (220, 220, 220), statBox)
+  pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
+  statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
+  screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Update display
   pygame.display.flip()
   FPS.tick(30)
