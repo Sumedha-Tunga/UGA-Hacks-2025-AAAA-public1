@@ -5,4 +5,5 @@ images = {
   "Sanford Stadium": "sanford.png",
   "airport": "airport.png",
   "amc": "amc.png"
+  ""
 }

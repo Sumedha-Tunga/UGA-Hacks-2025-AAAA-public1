@@ -99,8 +99,7 @@ while running:
   for i, line in enumerate(lines):
     gameTextSurface = font.render(line, True, (0, 0, 0))
     screen.blit(gameTextSurface, (textBox.x + 10, textBox.y + 10 + i * font.get_height()))
-  lines = choiceText.split('\n')
-  for i, line in enumerate(lines):
+  for i, line in enumerate(choiceText):
     color = (100, 100, 100)
     prefix = "  "
     if i == index:
