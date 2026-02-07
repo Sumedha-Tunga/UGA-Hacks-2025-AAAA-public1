@@ -15,17 +15,28 @@ index = 0
 currentLocation = "home"
 gameText = "You are in a forest.\nThis is the game text."
 choiceText = "> Reference\n> Of\n> Four\n> Lines"
+selected = False
+index = 0
 # Limit FPS for better performance
 FPS = pygame.time.Clock()
 FPS.tick(30)
 # Game loop
 running = True
 while running:
-  # Check for quit
+  selected = False
+  # Input handling.
   for event in pygame.event.get():
     if event.type == pygame.QUIT:
       running = False
-  # Choice index / input handling.
+    if event.type == pygame.KEYDOWN:
+      if event.key == pygame.K_UP:
+        if index > 0:
+          index -= 1
+      if event.key == pygame.K_DOWN:
+        if index < len(choiceText.split('\n')):
+          index += 1
+      if event.key == pygame.K_RETURN:
+        selected = True
   # Decision Tree Code Starts Here
   if (currentLocation == "home"):
     gameText = "Welcome to The Lost City of Atlanta"
@@ -47,9 +58,11 @@ while running:
   lines = choiceText.split('\n')
   for i, line in enumerate(lines):
     color = (100, 100, 100)
+    prefix = "  "
     if i == index:
       color = (0, 0, 0)
-    choiceTextSurface = font.render("> " + line, True, color)
+      prefix = "> "
+    choiceTextSurface = font.render(prefix + line, True, color)
     screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
   # Update display
   pygame.display.flip()
