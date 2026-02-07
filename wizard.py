@@ -3,7 +3,7 @@
 # hat
 # image
 
-mana = 5
+mana = 10
 hp = 100
 hat = False
 wizardImage = None
