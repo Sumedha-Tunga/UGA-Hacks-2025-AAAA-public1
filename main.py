@@ -53,8 +53,8 @@ while running:
       currentLocation = "Sanford Stadium"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n"
-      "Ahead of you are 3 paths, which would you like to go through")
-      choiceText = "Enchanted Forest\nPeaceful Meadow\nBurning Pit"
+      "Ahead of you are 2 choices, which would you like to choose")
+      choiceText = "Use 5 mana and reduce HP to 1 to go to Athen's Ben Epps Airport to fly a plane to Atlanta's Hartsfield-Jackson International Airport \nPeaceful Meadow\nBurning Pit"
     if (currentLocation == "home" and index == 1):
       running = False
     if (currentLocation == "Sanford Stadium" and index == 0):
