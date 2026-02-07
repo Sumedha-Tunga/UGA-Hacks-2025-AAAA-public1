@@ -62,9 +62,9 @@ while running:
       gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
       choiceText = "Take a car to The Convention\nWalk all the way to the GWCC"
     if (currentLocation == "Sanford Stadium" and index == 1):
-      currentLocation = "meadow"
+      currentLocation = "amc"
       gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
-    if (currentLocation == "Sanford Stadium" and index == 2):
+    if (currentLocation == "amc" and index == 2):
       currentLocation = "pit"
       gameText = "You have entered the Burning Pit\nYou jump into the pit and die a miserable death.\nI'm not sure what you were expecting"
       choiceText = "Restart\nQuit"
