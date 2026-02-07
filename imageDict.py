@@ -4,6 +4,6 @@ images = {
   "home": "home.png",
   "Sanford Stadium": "sanford.png",
   "airport": "airport.png",
-  "amc": "amc.png"
-  ""
+  "amc": "amc.png",
+  "The Convention": 
 }
