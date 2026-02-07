@@ -1,4 +1,4 @@
 images = {
   "home" : "home.png",
-  "forest" : "forest.jpg"
+  "airport" : "forest.jpg"
 }
