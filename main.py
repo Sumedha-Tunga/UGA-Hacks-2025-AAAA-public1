@@ -51,33 +51,39 @@ while running:
   if selected == True:
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
+      index = 0
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
       "Ahead of you are 2 choices, which would you like to choose")
       choiceText = ("Use 5 mana and reduce HP to 1 to teleport to Athen's Ben Epps Airport to fly a plane to Atlanta's Hartsfield-Jackson International Airport \n"
       "Walk all the way to the AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie")
-    if (currentLocation == "home" and index == 1):
+    elif (currentLocation == "home" and index == 1):
       running = False
-    if (currentLocation == "Sanford Stadium" and index == 0):
+    elif (currentLocation == "Sanford Stadium" and index == 0):
       currentLocation = "airport"
+      index = 0
       gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
       choiceText = "Take a car to The Convention\nWalk all the way to the GWCC"
-    if (currentLocation == "airport" and index == 0):
+    elif (currentLocation == "airport" and index == 0):
       currentLocation = "The Convention"
+      index = 0
       gameText = "You drive to the convention and have an amazing time before heading back to your world. YOU WIN!"
       choiceText = "Exit"
-    if (currentLocation == "airport" and index == 1):
+    elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
+      index = 0
       gameText = "You walk to the convention and have an amazing time before heading back to your world. YOU WIN!"
       choiceText = "Exit"
-    if (currentLocation == "Sanford Stadium" and index == 1):
+    elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
+      index = 0
       gameText = "You have "
-    if (currentLocation == "amc" and index == 0):
+    elif (currentLocation == "amc" and index == 0):
       currentLocation = ""
+      index = 0
       gameText = ""
       choiceText = ""
-    if (currentLocation == "The Convention" and index == 0):
+    elif (currentLocation == "The Convention" and index == 0):
       running = False
   # Decision Tree Code Ends Here
   screen.fill((0,0,0))
