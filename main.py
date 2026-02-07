@@ -11,7 +11,7 @@ screen = pygame.display.set_mode((720, 720))
 textBox = pygame.Rect(10, 10, 700, 140)
 imageBox = pygame.Rect(10, 160, 700, 380)
 decisionBox = pygame.Rect(10, 550, 700, 160)
-wizardBox = pygame.Rect(10, 490, 100, 100)
+wizardBox = pygame.Rect(10, 440, 100, 100)
 statBox = pygame.Rect(480, 160, 230, 50)
 pygame.display.set_caption("THE LOST CITY OF ATLANTA")
 def manaPopup():
