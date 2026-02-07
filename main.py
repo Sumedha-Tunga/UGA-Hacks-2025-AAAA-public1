@@ -9,27 +9,30 @@ screen = pygame.display.set_mode((720, 720))
 textBox = pygame.Rect(10, 10, 700, 140)
 imageBox = pygame.Rect(10, 160, 700, 380)
 decisionBox = pygame.Rect(10, 550, 700, 160)
-pygame.display.set_caption("we can cross that bridge later")
+pygame.display.set_caption("THE LOST CITY OF ATLANTA")
+index = 0;
 # Declare text strings.
 gameText = "You are in a forest.\nThis is the game text."
 choiceText = "> Reference\n> Of\n> Four\n> Lines"
 # Limit FPS for better performance
 FPS = pygame.time.Clock()
 FPS.tick(30)
-# Game loop and check for quit
+# Game loop
 running = True
 while running:
+  # Check for quit
   for event in pygame.event.get():
     if event.type == pygame.QUIT:
       running = False
+  # Choice index / input handling.
   # Decision Tree Code Starts Here
   
   # Decision Tree Code Ends Here
   screen.fill((0,0,0))
   # Draw all relevant rectangles.
-  pygame.draw.rect(screen, (255, 0, 0), textBox)
-  pygame.draw.rect(screen, (255, 0, 0), imageBox)
-  pygame.draw.rect(screen, (255, 0, 0), decisionBox)
+  pygame.draw.rect(screen, (220, 220, 220), textBox)
+  pygame.draw.rect(screen, (220, 220, 220), imageBox)
+  pygame.draw.rect(screen, (220, 220, 220), decisionBox)
   pygame.draw.rect(screen, (255, 255, 255), textBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), imageBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), decisionBox, 2)
@@ -40,7 +43,10 @@ while running:
     screen.blit(gameTextSurface, (textBox.x, textBox.y + i * font.get_height()))
   lines = choiceText.split('\n')
   for i, line in enumerate(lines):
-    choiceTextSurface = font.render(line, True, (0, 0, 0))
+    color = (50, 50, 50)
+    if i == index:
+      color = (0, 0, 0)
+    choiceTextSurface = font.render(line, True, (50, 50, 50))
     screen.blit(choiceTextSurface, (decisionBox.x, decisionBox.y + i * font.get_height()))
   # Update display
   pygame.display.flip()
