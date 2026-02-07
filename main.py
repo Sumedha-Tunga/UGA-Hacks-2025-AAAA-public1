@@ -102,7 +102,12 @@ while running:
   resizedWizard = pygame.transform.scale(wizardSurface, (wizardBox.width, wizardBox.height))
   screen.blit(resizedWizard, wizardBox.topleft)
   # Stat box
-  pygame.draw.rect(screen, (220, 220, 220), statBox)
+  if (currentLocation == "home"):
+    wizard.mana = 5;
+    wizard.hat = False
+    wizard.hp = 100
+  else:
+    pygame.draw.rect(screen, (220, 220, 220), statBox)
   pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
   statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
   screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
