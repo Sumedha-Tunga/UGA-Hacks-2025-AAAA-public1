@@ -56,7 +56,7 @@ while running:
       "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
       "Ahead of you are 2 choices, which would you like to choose")
       choiceText = ("Use 5 mana and reduce HP to 1 to teleport to Athen's Ben Epps\nAirport to fly a plane to Atlanta's Hartsfield-Jackson International Airport",
-      "Walk all the way to the AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie")
+      "Walk all the way to the AMC Theatre in Bethlehem, GA")
     elif (currentLocation == "home" and index == 1):
       running = False
     elif (currentLocation == "Sanford Stadium" and index == 0):
@@ -77,7 +77,7 @@ while running:
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
-      gameText = "You have "
+      gameText = "You watch a Harry Potter movie and have a great time "
     elif (currentLocation == "amc" and index == 0):
       currentLocation = ""
       index = 0
