@@ -34,7 +34,7 @@ while running:
         if index > 0:
           index -= 1
       if event.key == pygame.K_DOWN:
-        if index < len(choiceText.split('\n')):
+        if index < len(choiceText.split('\n')) - 1:
           index += 1
       if event.key == pygame.K_RETURN:
         selected = True
