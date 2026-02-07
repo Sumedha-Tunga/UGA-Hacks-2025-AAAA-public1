@@ -11,6 +11,12 @@ textBox = pygame.Rect(10, 10, 700, 140)
 imageBox = pygame.Rect(10, 160, 700, 380)
 decisionBox = pygame.Rect(10, 550, 700, 160)
 pygame.display.set_caption("THE LOST CITY OF ATLANTA")
+def manaPopup():
+  popupBox = pygame.Rect(30, 180, 660, 340)
+  choiceTextSurface = font.render("Not enough Mana!", True, color)
+  screen.blit(manaSurface, (popupBox.x + 10, popupBox.y + 10))
+  pygame.display.flip()
+  pygame.time.wait(5)
 index = 0
 # String vars for game state
 currentLocation = "home"
@@ -79,11 +85,11 @@ while running:
       prefix = "> "
     choiceTextSurface = font.render(prefix + line, True, color)
     screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
-#  # Render images
-#    currentImage = images[currentLocation]
-#    imageSurface = pygame.image.load(currentImage).convert_alpha()
-#    resizedImage = pygame.transform.scale(currentImage, (imageBox.width, imageBox.height))
-#    screen.blit(resizedImage, imageBox.topleft)
+  # Render images
+    currentImage = imageDict.images[currentLocation]
+    imageSurface = pygame.image.load(currentImage).convert_alpha()
+    resizedImage = pygame.transform.scale(currentImage, (imageBox.width, imageBox.height))
+    screen.blit(resizedImage, imageBox.topleft)
   # Update display
   pygame.display.flip()
   FPS.tick(30)
