@@ -58,8 +58,9 @@ while running:
     if (currentLocation == "home" and index == 1):
       running = False
     if (currentLocation == "Sanford Stadium" and index == 0):
-      currentLocation = "forest"
-      gameText = "You have entered the Enchanted Forest"
+      currentLocation = "airport"
+      gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
+      
     if (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "meadow"
       gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
