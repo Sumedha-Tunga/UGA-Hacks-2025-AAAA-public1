@@ -2,6 +2,6 @@
 # hp
 # hat
 
-mana = 5
+mana = 10
 hp = 100
 hat = False
