@@ -37,7 +37,7 @@ while running:
   lines = gameText.splitlines()
   for i, line in enumerate(lines):
     gameTextSurface = font.render(gameText, True, (0, 0, 0))
-    screen.blit(gameTextSurface, (textBox.x, textBox.y + i * font.getheight()))
+    screen.blit(gameTextSurface, (textBox.x, textBox.y + i * font.get_height()))
   lines = choiceText.splitlines()
   for i, line in enumerate(lines):
     choiceTextSurface = font.render(choiceText, True, (0, 0, 0))
