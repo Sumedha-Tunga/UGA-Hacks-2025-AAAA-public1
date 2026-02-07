@@ -3,7 +3,8 @@ import sys
 from pygame.locals import *
 pygame.init
 screen = pygame.display.set_mode((720, 720))
-pygame.display.set_caption("WIZARD MOMENT")
+screen.fill(0,0,0)
+pygame.display.set_caption("we can cross that bridge later")
 FPS = pygame.time.Clock()
 FPS.tick(30)
 running = True
