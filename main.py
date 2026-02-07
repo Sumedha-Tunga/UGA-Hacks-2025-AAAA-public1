@@ -52,7 +52,7 @@ while running:
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
-      "and are on a journey to reach the wizard convention in the Lost City of Atlanta\n"
+      "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
       "Ahead of you are 2 choices, which would you like to choose")
       choiceText = "Use 5 mana and reduce HP to 1 to go to Athen's Ben Epps Airport to fly a plane to Atlanta's Hartsfield-Jackson International Airport \nPeaceful Meadow\nBurning Pit"
     if (currentLocation == "home" and index == 1):
@@ -60,7 +60,7 @@ while running:
     if (currentLocation == "Sanford Stadium" and index == 0):
       currentLocation = "airport"
       gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
-      
+      choiceText = "Take a car to The Convention\nWalk all the way to the GWCC"
     if (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "meadow"
       gameText = "You have entered the Peaceful Meadow\nAs you're strolling along you notice your vision start to fade.\nYou collapse into an eternal slumber."
