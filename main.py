@@ -1,5 +1,6 @@
 import pygame
 import sys
+import random
 import imageDict
 # TODO: import assets
 from pygame.locals import *
@@ -89,3 +90,4 @@ while running:
   FPS.tick(30)
 pygame.quit
 sys.exit()
+
