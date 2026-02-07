@@ -40,7 +40,7 @@ while running:
         selected = True
   # Decision Tree Code Starts Here
   if selected == True:
-    if (currentLocation == "home"):
+    if (currentLocation == "home" & index == 0):
       gameText = "Welcome to The Lost City of Atlanta"
       choiceText = "Start\nQuit"
     if (currentLocation == "beginningLocation"):
