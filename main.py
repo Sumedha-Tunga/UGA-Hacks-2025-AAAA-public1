@@ -50,7 +50,7 @@ while running:
   # Decision Tree Code Starts Here
   if selected == True:
     if (currentLocation == "home" and index == 0):
-      currentLocation == "Sanford Stadium"
+      currentLocation = "Sanford Stadium"
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
       "Ahead of you are 2 choices, which would you like to choose")
