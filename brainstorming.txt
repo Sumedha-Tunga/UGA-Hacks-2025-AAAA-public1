@@ -11,3 +11,5 @@
 > what happens to the wizard player is rng'ed, but every location/place will be visited in every playthrough
 > there's mana and health points, losing all mana won't kill u but losing all health will
 > stop for a rat meat sandwich to regain health
+> wizard has the chance to impress another wizard by taking their hat
+    > hat gives +1 mana
