@@ -31,7 +31,6 @@ sanford stadium (start screen)
                                 gps to tell u not to and u don't make it to THE convention (lose)
 
                 --> non-magic choice: walk to a xpress atl bus stop in Dacula (gwinnett), wait (rng amnt of time, deduct health based off of it), take xpress ATL bus
-                    --> rng, either it's day (50% chance) or night (50% chance) when u get to ATL
                     --> bus takes u to Emory, where you do a magic show for the pre-med students there; make choice,
 
                         --> magic choice: a student from Emory hears about your journey and is so impressed by your magic show he offers to give you a ride to THE Convention and you get a hat (hat gives +1 mana but the player doesn't know that)

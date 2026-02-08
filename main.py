@@ -83,7 +83,6 @@ International Airport.""")
 
     elif (currentLocation == "airport" and index == 0):
       day = random.randint(0, 100)
-
       if (day <= 5):
         currentLocation = "GWCC Day"
       else:
@@ -92,8 +91,8 @@ International Airport.""")
       traffic = random.randint(0, 100)
       if (traffic <= 5):
         gameText = """You drive to THE Convention using inner roads
-and make it to THE Convention within 20 minutes and
-have a great time. YOU WIN!"""
+and make it to THE Convention within 20 minutes 
+and have a great time. YOU WIN!"""
         choiceText = ("Exit",)
       elif (traffic > 5):
         currentLocation = "Traffic"
@@ -108,13 +107,13 @@ you miss THE Convention altogether. YOU LOSE."""
       index = 0
       night = random.randint(0, 100)
 
-      if (night <= 5):
+      if (night < 5):
         currentLocation = "GWCC Day"
         gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
 
-      elif (night > 5):
-        currentLocation = "back alley"
+      else:
+        currentLocation = "Dark Alley"
         gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
         choiceText = ("Exit",)
 
@@ -234,8 +233,6 @@ YOU LOSE."""
     elif (currentLocation == "The Convention" and index == 0):
       running = False
     elif (currentLocation == "Starcourt Mall" and index == 0):
-      running = False
-    elif (currentLocation == "back alley" and index == 0):
       running = False
   # Decision Tree Code Ends Here
 
