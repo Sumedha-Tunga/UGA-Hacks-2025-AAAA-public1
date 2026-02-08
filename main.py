@@ -107,7 +107,7 @@ while running:
       if (mall <= 50):
         currentLocation = "Starcourt Mall"
         index = 0
-        gameText = "You have an excellent time at the mall, however you miss the convention. YOU LOSE"
+        gameText = "You have an excellent time at the mall, however you\nmiss the convention. YOU LOSE"
         choiceText = ("Exit",)
       else:
         currentLocation = "Gwinnett Place Mall"
