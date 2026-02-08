@@ -7,6 +7,7 @@ from pygame.locals import *
 pygame.init()
 # Set up and start music and button press sound
 pygame.mixer.music.load("atlanta.mp3")
+pygame.mixer.music.set_volume(0.4)
 pygame.mixer.music.play(-1)
 sound_effect = pygame.mixer.Sound("button.mp3")
 # Set up pygame variables and display elements
