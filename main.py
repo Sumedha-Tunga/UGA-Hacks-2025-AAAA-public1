@@ -180,6 +180,7 @@ to give you a ride to THE Convention""",)
       if (auto > 75):
         currentLocation = "GWCC Day"
         index = 0
+        wizard.mana -= 1
         gameText = "Fortunately, the driver is able to understand\nyou and you reach the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
 
