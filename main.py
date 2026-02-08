@@ -205,6 +205,7 @@ to give you a ride to THE Convention""",)
           choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 1):
+      wizard.mana = 4
       currentLocation = "US-29"
       index = 0
       gameText = "You get pulled over by the police and are forced to ditch the car outershell."
@@ -212,14 +213,15 @@ to give you a ride to THE Convention""",)
 
     elif (currentLocation == "US-29" and index == 0):
 
-      if (random() > 0.75):
-        currentLocation = "The Convention"
+      auto = random.randint(0, 100)
+      if (auto > 75):
+        currentLocation = "GWCC Day"
         index = 0
         gameText = "Fortunately, the driver is able to understand\nyou and you reach the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
 
       else:
-        currentLocation = "Miami"
+        currentLocation = "Miami Beach Convention Center"
         index = 0
         gameText = "The driver misunderstands you thinking you said Agartala instead of Atlanta and takes you to Miami YOU LOSE"
         choiceText = ("Exit",)
@@ -227,25 +229,34 @@ to give you a ride to THE Convention""",)
     elif (currentLocation == "amc" and index == 2):
       currentLocation = "US-29" 
       index = 0
-      hh = random.randint(0, 100)
-      if (hh <= 33):
+      # hh = random.randint(0, 100)
+      hh = 2
+      if (hh < 33):
+        currentLocation = "Spaghetti Junction"
+        index = 0
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
         if (currentLocation == "US-29" and index == 0):
+          currentLocation = "auto.png"
+          index = 0
           wizard.mana -= 1
           gameText = "You guys were actually barely on the interchange \nwhen you turned it into spaghetti, \nso y'all are stuck in a HUGE pile of spaghetti that \nWILL take multiple days to clean up, YOU LOSE."
           choiceText = ("Exit",)
         elif (currentLocation == "US-29" and index == 1):
+          index = 0
           wizard.hp -= 1
           nice = random.randint(0, 100)
 
-          if (nice <= 50):
-            currentLocation = "The Convention"
+          if (nice < 50):
+            currentLocation = "GWCC Night"
+            index = 0
             gameText = "The stranger accepts your HP and agrees to take you all they way to THE Convention, but you guys are so stuck in traffic that you only manage to make it to THE Convention for the last 20 minutes of it, very disappointing win."
             choiceText = ("Exit",)
 
           else:
+            currentLocation = "Sanford Stadium"
+            index = 0
             gameText = "The stranger throws your hp out the window and YOU get fined for littering on the highway, but because you're broke, you end up being teleported back to Sanford Stadium, which results in you missing THE Convention, YOU LOSE."
             choiceText = ("Exit",)
 
