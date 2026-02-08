@@ -77,8 +77,8 @@ of Atlanta. Ahead of you lie 2 choices.""")
       index = 0
       wizard.mana = 0
       wizard.hp = 1
-      gameText = ("""You have flown into Atlanta's Hartsfield-Jackson
-International Airport.""")
+      gameText = ("You have flown into Atlanta's Hartsfield-Jackson"
+      "\nInternational Airport.")
       choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
 
     elif (currentLocation == "airport" and index == 0):
@@ -90,16 +90,16 @@ International Airport.""")
       index = 0
       traffic = random.randint(0, 100)
       if (traffic < 5):
-        gameText = """You drive to THE Convention using inner roads
-and make it to THE Convention within 20 minutes 
-and have a great time. YOU WIN!"""
+        gameText = "You drive to THE Convention using inner roads"
+        "\nand make it to THE Convention within 20 minutes"
+        "\nand have a great time. YOU WIN!"
         choiceText = ("Exit",)
       else:
         currentLocation = "Traffic"
-        gameText = """You take an exit because the inner roads to the
-convention center are blocked off, but the route
-gets you SO STUCK in I-75/I-85 merger traffic that
-you miss THE Convention altogether. YOU LOSE."""
+        gameText = "You take an exit because the inner roads to the"
+        "\nconvention center are blocked off, but the route"
+        "\ngets you SO STUCK in I-75/I-85 merger traffic that"
+        "\nyou miss THE Convention altogether. YOU LOSE."
         choiceText = ("Exit",)
 
     elif (currentLocation == "airport" and index == 1):
@@ -143,8 +143,7 @@ you miss THE Convention altogether. YOU LOSE."""
       index = 0
       wizard.mana = 0
       wizard.hp = 1
-      gameText = ("""You have teleported into Atlanta's Hartsfield-Jackson
-International Airport.""")
+      gameText = ("You have teleported into Atlanta's Hartsfield-Jackson\nInternational Airport.")
       choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
 
       if (currentLocation == "airport" and index == 0):
@@ -156,16 +155,16 @@ International Airport.""")
         index = 0
         traffic = random.randint(0, 100)
         if (traffic < 45):
-          gameText = """You drive to THE Convention using inner roads
-and make it to THE Convention within 20 minutes 
-and have a great time. YOU WIN!"""
+          gameText = "You drive to THE Convention using inner roads
+          "\nand make it to THE Convention within 20 minutes 
+          "\nand have a great time. YOU WIN!"
           choiceText = ("Exit",)
         else:
           currentLocation = "Traffic"
-          gameText = """You take an exit because the inner roads to the
-convention center are blocked off, but the route
-gets you SO STUCK in I-75/I-85 merger traffic that
-you miss THE Convention altogether. YOU LOSE."""
+          gameText = "You take an exit because the inner roads to the"
+          "\nconvention center are blocked off, but the route"
+          "\ngets you SO STUCK in I-75/I-85 merger traffic that"
+          "\nyou miss THE Convention altogether. YOU LOSE."
           choiceText = ("Exit",)
 
       elif (currentLocation == "airport" and index == 1):
@@ -186,9 +185,8 @@ you miss THE Convention altogether. YOU LOSE."""
       currentLocation = "Dacula"
       index = 0
       gameText = "You wait at the bus stop and get on an Xpress ATL\nbus that takes you to Emory. At Emory, you\nperform a magic show for the students there."
-      choiceText = (""" A student from Emory hears about your journey and is 
-so impressed by your magic show he offers 
-to give you a ride to THE Convention""",)
+      choiceText = ("A student from Emory hears about your journey\nand is so impressed by your magic show he offers "
+      "to give you a ride to THE Convention",)
 
       if (currentLocation == "Dacula" and index == 0):
         index = 0
@@ -208,7 +206,7 @@ to give you a ride to THE Convention""",)
       wizard.mana = 4
       currentLocation = "US-29"
       index = 0
-      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
+      gameText = "You get pulled over by the police and are forced\nto ditch the car outershell."
       choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
 
     elif (currentLocation == "US-29" and index == 0):
@@ -232,8 +230,8 @@ to give you a ride to THE Convention""",)
       if (hh < 33):
         currentLocation = "Spaghetti Junction"
         index = 0
-        gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
-        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
+        gameText = "A stranger picked you up! But now you\nguys are getting close to the Tom Moreland\nInterchange and traffic's getting bad."
+        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland\nInterchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
         if (currentLocation == "Spaghetti Junction" and index == 0):
           currentLocation = "Dark Alley"
@@ -249,20 +247,18 @@ to give you a ride to THE Convention""",)
           if (nice < 50):
             currentLocation = "GWCC Night"
             index = 0
-            gameText = "The stranger accepts your HP and agrees to take you all they way to THE Convention, but you guys are so stuck in traffic that you only manage to make it to THE Convention for the last 20 minutes of it, very disappointing win."
+            gameText = "The stranger accepts your HP and agrees to take you\nall they way to THE Convention, but you guys are so stuck\nin traffic that you only manage to make it to THE Convention\nfor the last 20 minutes of it, very disappointing win."
             choiceText = ("Exit",)
 
           else:
             currentLocation = "Sanford Stadium"
             index = 0
-            gameText = "The stranger throws your hp out the window and YOU get fined for littering on the highway, but because you're broke, you end up being teleported back to Sanford Stadium, which results in you missing THE Convention, YOU LOSE."
+            gameText = "The stranger throws your hp out the window and YOU\nget fined for littering on the highway, but because you're broke,\nyou end up being teleported back to Sanford Stadium, which\nresults in you missing THE Convention, YOU LOSE."
             choiceText = ("Exit",)
 
       else:
         currentLocation = "Dark Alley"
-        gameText = """No one wanted to pick you up, so you 
-get stranded at the AMC Bethlehem, 
-YOU LOSE."""
+        gameText = """No one wanted to pick you up, so you get\nstranded at the AMC Bethlehem, YOU LOSE."""
         choiceText = ("Exit",)
 
     elif (currentLocation == "Miami" and index == 0):
