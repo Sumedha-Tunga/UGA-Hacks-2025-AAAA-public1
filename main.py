@@ -229,8 +229,7 @@ to give you a ride to THE Convention""",)
     elif (currentLocation == "amc" and index == 2):
       currentLocation = "US-29" 
       index = 0
-      # hh = random.randint(0, 100)
-      hh = 2
+      hh = random.randint(0, 100)
       if (hh < 33):
         currentLocation = "Spaghetti Junction"
         index = 0
@@ -238,7 +237,7 @@ to give you a ride to THE Convention""",)
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
         if (currentLocation == "Spaghetti Junction" and index == 0):
-          currentLocation = "auto.png"
+          currentLocation = "Dark Alley"
           index = 0
           wizard.mana -= 1
           gameText = "You guys were actually barely on the interchange \nwhen you turned it into spaghetti, \nso y'all are stuck in a HUGE pile of spaghetti that \nWILL take multiple days to clean up, YOU LOSE."
