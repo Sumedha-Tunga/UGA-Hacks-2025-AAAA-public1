@@ -109,10 +109,21 @@ while running:
         gameText = "You have reached the Gwinnett Place Mall"
         choiceText = ("Exit",)
     elif (currentLocation == "amc" and index == 1):
-      currentLocation = "Miami"
+      currentLocation = "US-29"
       index = 0
-      gameText = ""
-      choiceText = ""
+      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
+      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
+    elif (currentLocation == "US-29" and index == 0):
+      if (random() > 0.75):
+        currentLocation = "The Convention"
+        index = 0
+        gameText = "Fortunately, the driver is able to understand\nyou and you reach the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+        choiceText = ("Exit",)
+      else:
+        currentLocation = "Miami"
+        index = 0
+        gameText = "The driver misunderstands you and takes you to Miami instead of Atlanta"
+        choiceText = ("Exit",)
     elif (currentLocation == "amc" and index == 2):
       currentLocation = ""
       index = 0
