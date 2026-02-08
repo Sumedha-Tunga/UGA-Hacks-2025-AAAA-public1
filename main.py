@@ -83,6 +83,7 @@ while running:
         "have a great time. YOU WIN!"
         choiceText = ("Exit",)
       elif (traffic > 5):
+        currentLocation = "Traffic"
         gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
         "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
         choiceText = ("Exit",)
@@ -129,7 +130,8 @@ while running:
       else:
         currentLocation = "Traffic"
         index = 0
-        gameText = "You make it to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+        gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
+        "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
         choiceText = ("Exit",)
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
