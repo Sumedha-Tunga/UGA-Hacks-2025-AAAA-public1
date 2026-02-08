@@ -61,7 +61,7 @@ while running:
       currentLocation = "Sanford Stadium"
       index = 0
       gameText = ("Hello Young Wizard, you have mysteriously\nappeared in the modern world "
-      "and are on a \njourney to reach The Convention in the Lost City of \nAtlanta. "
+      "and are on a \njourney to reach THE Convention in the Lost City of \nAtlanta. "
       "Ahead of you lie 2 choices.")
       choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\n"
       "Hartsfield-Jackson International Airport", "Walk all the way to the AMC Theatre in Bethlehem")
@@ -72,14 +72,14 @@ while running:
       index = 0
       wizard.mana = 0
       wizard.hp = 1
-      gameText = "You have flown into Atlanta's Hartfield-Jackson\nInternational Airport."
-      choiceText = ("Take a car to The Convention", "Walk all the way to the GWCC")
+      gameText = "You have flown into Atlanta's Hartsfield-Jackson\nInternational Airport."
+      choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
     elif (currentLocation == "airport" and index == 0):
       currentLocation = "The Convention"
       index = 0
       traffic = random.randint(0, 100)
       if (traffic <= 5):
-        gameText = "You drive to the convention using inner roads\nand make it to THE Convention in 20 minutes and\n"
+        gameText = "You drive to THE Convention using inner roads\nand make it to THE Convention within 20 minutes and\n"
         "have a great time. YOU WIN!"
         choiceText = ("Exit",)
       elif (traffic > 5):
@@ -89,13 +89,18 @@ while running:
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
-      gameText = "You walk to the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
-      choiceText = ("Exit",)
+      dayNight = random.randint(0, 100)
+      if (dayNight <= 5):
+        gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+        choiceText = ("Exit",)
+      elif (dayNight > 95):
+        gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
+        choiceText = ("Exit",)
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
       gameText = "You watch a Harry Potter movie and are deeply\ndissapointed at humans' knowledge of wizard\nhistory."
-      choiceText = ("Use 3 Mana to teleport to the Gwinett Place Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
+      choiceText = ("Use 3 Mana to teleport to the Gwinnett Place Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
       "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
     elif (currentLocation == "amc" and index == 0):
       if (random() > 0.7):
@@ -176,7 +181,7 @@ while running:
     pygame.draw.rect(screen, (220, 220, 220), statBox)
     pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
     statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
-  screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
+    screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Update display
   pygame.display.flip()
   FPS.tick(30)
