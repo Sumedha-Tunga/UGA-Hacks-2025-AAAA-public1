@@ -7,7 +7,7 @@ from pygame.locals import *
 pygame.init()
 # Set up and start music and button press sound
 pygame.mixer.music.load("atlanta.mp3")
-pygame.mixer.music.set_volume(0.4)
+pygame.mixer.music.set_volume(0.25)
 pygame.mixer.music.play(-1)
 sound_effect = pygame.mixer.Sound("button.mp3")
 # Set up pygame variables and display elements
@@ -145,8 +145,8 @@ while running:
     wizard.hp = 100
   else:
     pygame.draw.rect(screen, (220, 220, 220), statBox)
-  pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
-  statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
+    pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
+    statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
   screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Update display
   pygame.display.flip()
