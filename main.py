@@ -266,6 +266,8 @@ YOU LOSE."""
       running = False
     elif (currentLocation == "Starcourt Mall" and index == 0):
       running = False
+    elif (currentLocation == "GWCC Night" and index == 0):
+      running = False
   # Decision Tree Code Ends Here
 
   screen.fill((0,0,0))
