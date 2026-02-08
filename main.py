@@ -197,20 +197,7 @@ you miss THE Convention altogether. YOU LOSE."""
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
-      currentLocation = ""
-      index = 0
-      gameText = ""
-      choiceText = ""
-
-    elif (currentLocation == "Miami" and index == 0):
-      running = False
-
-    elif (currentLocation == "Dark Alley" and index == 0):
-      running = False
-    elif (currentLocation == "Traffic" and index == 0):
-      running = False
       hh = random.randint(0, 100)
-
       if (hh < 33):
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
@@ -235,6 +222,13 @@ you miss THE Convention altogether. YOU LOSE."""
         gameText = "No one wanted to pick you up, so you get stranded at the AMC Bethlehem, YOU LOSE."
         choiceText = ("Exit,")
 
+    elif (currentLocation == "Miami" and index == 0):
+      running = False
+
+    elif (currentLocation == "Dark Alley" and index == 0):
+      running = False
+    elif (currentLocation == "Traffic" and index == 0):
+      running = False
     elif (currentLocation == "The Convention" and index == 0):
       running = False
 
