@@ -115,6 +115,8 @@ while running:
         gameText = "You have reached the (now abandoned) Gwinnett Place Mall"
         choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
     elif (currentLocation == "Gwinnett Place Mall" and index == 0):
+      dayNight = random.randint(0, 100)
+      if (dayNight)
       currentLocation = "airport2"
       index = 0
       gameText = "You reach the airport"
