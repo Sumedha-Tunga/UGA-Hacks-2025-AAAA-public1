@@ -232,7 +232,6 @@ you miss THE Convention altogether. YOU LOSE."""
       running = False
     elif (currentLocation == "The Convention" and index == 0):
       running = False
-
     elif (currentLocation == "Starcourt Mall" and index == 0):
       running = False
   # Decision Tree Code Ends Here
