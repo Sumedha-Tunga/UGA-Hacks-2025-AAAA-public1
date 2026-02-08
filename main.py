@@ -5,6 +5,11 @@ import imageDict
 import wizard
 from pygame.locals import *
 pygame.init()
+# Set up and start music and button press sound
+pygame.mixer.music.load("atlanta.mp3")
+pygame.mixer.music.set_volume(0.25)
+pygame.mixer.music.play(-1)
+sound_effect = pygame.mixer.Sound("button.mp3")
 # Set up pygame variables and display elements
 font = pygame.font.Font(None, 40)
 screen = pygame.display.set_mode((720, 720))
@@ -40,46 +45,58 @@ while running:
       running = False
     if event.type == pygame.KEYDOWN:
       if event.key == pygame.K_UP:
+        sound_effect.play()
         if index > 0:
           index -= 1
       if event.key == pygame.K_DOWN:
+        sound_effect.play()
         if index < len(choiceText) - 1:
           index += 1
       if event.key == pygame.K_RETURN:
+        sound_effect.play()
         selected = True
   # Decision Tree Code Starts Here
   if selected == True:
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
       index = 0
-      gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
-      "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
-      "Ahead of you are 2 choices, which would you like to choose")
-      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to Athen's Ben Epps\nAirport to fly a plane to Atlanta's Hartsfield-Jackson International Airport",
-      "Walk all the way to the AMC Theatre in Bethlehem, GA")
+      gameText = ("Hello Young Wizard, you have mysteriously\nappeared in the modern world "
+      "and are on a \njourney to reach The Convention in the Lost City of \nAtlanta. "
+      "Ahead of you lie 2 choices.")
+      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\n"
+      "Hartsfield-Jackson International Airport", "Walk all the way to the AMC Theatre in Bethlehem")
     elif (currentLocation == "home" and index == 1):
       running = False
     elif (currentLocation == "Sanford Stadium" and index == 0):
       currentLocation = "airport"
       index = 0
-      gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
+      wizard.mana = 0
+      wizard.hp = 1
+      gameText = "You have flown into Atlanta's Hartfield-Jackson\nInternational Airport."
       choiceText = ("Take a car to The Convention", "Walk all the way to the GWCC")
     elif (currentLocation == "airport" and index == 0):
       currentLocation = "The Convention"
       index = 0
-      gameText = "You drive to the convention and have an amazing time before heading back to your world. YOU WIN!"
-      choiceText = ("Exit")
+      traffic = random.randint(0, 100)
+      if (traffic <= 5):
+        gameText = "You drive to the convention using inner roads\nand make it to THE Convention in 20 minutes and\n"
+        "have a great time. YOU WIN!"
+        choiceText = ("Exit",)
+      elif (traffic > 5):
+        gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
+        "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
+        choiceText = ("Exit",)
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
-      gameText = "You walk to the convention and have an amazing time before heading back to your world. YOU WIN!"
-      choiceText = ("Exit")
+      gameText = "You walk to the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+      choiceText = ("Exit",)
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
-      gameText = "You watch a Harry Potter movie and are deeply dissapointed at humans' knowledge of wizard history"
-      choiceText = ("Use 3 Mana to teleport to the Gwinett Palace Mall", "Use 1 Mana to spawn in 3 friends and a car outer shell with a valid GA license plate on it", 
-                    "Hitchhike down US-29 until Tom-Moreland Interchange (i-285,i-85)")
+      gameText = "You watch a Harry Potter movie and are deeply\ndissapointed at humans' knowledge of wizard\nhistory."
+      choiceText = ("Use 3 Mana to teleport to the Gwinett Palace Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
+      "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
     elif (currentLocation == "amc" and index == 0):
       currentLocation = "Starcourt Mall"
       index = 0
@@ -111,18 +128,19 @@ while running:
   pygame.draw.rect(screen, (255, 255, 255), imageBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), decisionBox, 2)
   # Handle text newlines. Render text.
-  lines = gameText.split('\n')
+  lines = gameText.splitlines() or [gameText]
   for i, line in enumerate(lines):
     gameTextSurface = font.render(line, True, (0, 0, 0))
     screen.blit(gameTextSurface, (textBox.x + 10, textBox.y + 10 + i * font.get_height()))
-  for i, line in enumerate(choiceText):
-    color = (100, 100, 100)
-    prefix = "  "
-    if i == index:
-      color = (0, 0, 0)
-      prefix = "> "
-    choiceTextSurface = font.render(prefix + line, True, color)
-    screen.blit(choiceTextSurface, (decisionBox.x + 10, decisionBox.y + 10 + i * font.get_height()))
+  y_offset = 0
+  for i, choice in enumerate(choiceText):
+    sublines = choice.splitlines() or [choice]
+    for j, sub in enumerate(sublines):
+      color = (0, 0, 0) if i == index else (100, 100, 100)
+      prefix = "> " if i == index and j == 0 else "  "
+      surface = font.render(prefix + sub, True, color)
+      screen.blit(surface, (decisionBox.x + 10, decisionBox.y + 10 + y_offset))
+      y_offset += font.get_height()
   # Render images
   currentImage = imageDict.images[currentLocation]
   imageSurface = pygame.image.load(currentImage).convert_alpha()
@@ -141,8 +159,8 @@ while running:
     wizard.hp = 100
   else:
     pygame.draw.rect(screen, (220, 220, 220), statBox)
-  pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
-  statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
+    pygame.draw.rect(screen, (255, 255, 255), statBox, 2)
+    statTextSurface = font.render(("Mana: " + str(wizard.mana) + ", HP: " + str(wizard.hp)), True, (0, 0, 0))
   screen.blit(statTextSurface, (statBox.x + 10, statBox.y + 10))
   # Update display
   pygame.display.flip()
