@@ -5,5 +5,8 @@ images = {
   "Sanford Stadium": "sanford.png",
   "airport": "airportinterior.png",
   "amc": "amc.png",
-  "The Convention": "gwcc.png"
+  "The Convention": "gwcc.png",
+  "Emory Student": "emorystudent.jpg",
+  "Atlanta Highway No Traffic": "atlhighwaynotraffic.png",
+  "Miami Beach Convention Center: "miamibeachconventioncenter.png"
 }
