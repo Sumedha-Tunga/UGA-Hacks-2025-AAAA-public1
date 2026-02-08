@@ -32,15 +32,7 @@ sanford stadium (start screen)
 
                 --> non-magic choice: walk to a xpress atl bus stop in Dacula (gwinnett), wait (rng amnt of time, deduct health based off of it), take xpress ATL bus
                     --> bus takes u to Emory, where you do a magic show for the pre-med students there; make choice,
-
-                        --> magic choice: a student from Emory hears about your journey and is so impressed by your magic show he offers to give you a ride to THE Convention and you get a hat (hat gives +1 mana but the player doesn't know that)
-                            --> rng, there is either ABSOLUTELY NO TRAFFIC WHATSOEVER FOR THE ENTIRE TRIP and you make it to THE Convention (5% chance)
-                                or y'all (you and the Emory kid u just met) have to fight the UGA Mascot bc what r u doing in ATL with ATL Folk u traitor (95% chance)
-                                --> ig u and a Emory kid are fighting off the UGA Mascot; make choice
-                                    --> magic choice: use 1 mana to adopt the UGA Mascot and take him, Emory kid, and urself to THE Convention (win)
-                                    --> magic choice: use 1 mana to fight the UGA Mascot with Emory kid and y'all lose bc the UGA mascot does the whole "Go Dawgs, Sic 'em, WOOF WOOF WOOF WOOF" thing (lose)
-
-                        --> non-magic choice: a student from Emory hears about your journey and is so impressed by your magic show he offers to give you a ride to
+                        --> choice: a student from Emory hears about your journey and is so impressed by your magic show he offers to give you a ride to
                             THE Convention
                             --> rng, there is either traffic and u + Emory kid make it for the final 20 minutes of THE Convention (75% chance) (very disappointing win)
                                 or there is ABSOLUTELY NO TRAFFIC WHATSOEVER SOMEWAY SOMEHOW and u guys make it to THE Convention for the full time (25% chance) (win)
