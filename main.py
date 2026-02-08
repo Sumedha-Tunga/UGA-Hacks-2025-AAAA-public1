@@ -60,11 +60,11 @@ while running:
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
       index = 0
-      gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
-      "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
-      "Ahead of you are 2 choices, which would you like to choose")
-      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\nHartsfield-Jackson International Airport",
-      "Walk all the way to the AMC Theatre in Bethlehem")
+      gameText = ("Hello Young Wizard, you have mysteriously\nappeared in the modern world "
+      "and are on a \njourney to reach The Convention in the Lost City of \nAtlanta. "
+      "Ahead of you lie 2 choices.")
+      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\n"
+      "Hartsfield-Jackson International Airport", "Walk all the way to the AMC Theatre in Bethlehem")
     elif (currentLocation == "home" and index == 1):
       running = False
     elif (currentLocation == "Sanford Stadium" and index == 0):
@@ -72,29 +72,31 @@ while running:
       index = 0
       wizard.mana = 0
       wizard.hp = 1
-      gameText = "You have flown to Atlanta's Hartfield-Jackson International Airport"
+      gameText = "You have flown into Atlanta's Hartfield-Jackson\nInternational Airport."
       choiceText = ("Take a car to The Convention", "Walk all the way to the GWCC")
     elif (currentLocation == "airport" and index == 0):
       currentLocation = "The Convention"
       index = 0
       traffic = random.randint(0, 100)
       if (traffic <= 5):
-        gameText = "You drive to the convention using inner roads and make it to THE Convention in 20 minutes and have a great time. YOU WIN!"
+        gameText = "You drive to the convention using inner roads\nand make it to THE Convention in 20 minutes and\n"
+        "have a great time. YOU WIN!"
         choiceText = ("Exit",)
       elif (traffic > 5):
-        gameText = "You take an exit because the inner roads to the convention center are blocked off, but the route you take gets you SO STUCK in I-75/I-85 merger traffic that you miss THE Convention altogether. YOU LOSE."
+        gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
+        "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
         choiceText = ("Exit",)
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
-      gameText = "You walk to the convention and have an amazing time before heading back to your world. YOU WIN!"
+      gameText = "You walk to the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
       choiceText = ("Exit",)
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
-      gameText = "You watch a Harry Potter movie and are deeply dissapointed at humans' knowledge of wizard history"
-      choiceText = ("Use 3 Mana to teleport to the Gwinett Palace Mall", "Use 1 Mana to spawn in 3 friends and a car outer shell with a valid GA license plate on it", 
-                    "Hitchhike down US-29 until Tom-Moreland Interchange (i-285,i-85)")
+      gameText = "You watch a Harry Potter movie and are deeply\ndissapointed at humans' knowledge of wizard\nhistory."
+      choiceText = ("Use 3 Mana to teleport to the Gwinett Palace Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
+      "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
     elif (currentLocation == "amc" and index == 0):
       currentLocation = ""
       index = 0
