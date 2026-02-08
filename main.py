@@ -287,5 +287,3 @@ YOU LOSE."""
   FPS.tick(30)
 pygame.quit
 sys.exit()
-
-
