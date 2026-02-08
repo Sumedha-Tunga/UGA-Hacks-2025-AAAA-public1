@@ -234,7 +234,7 @@ to give you a ride to THE Convention""",)
 
         if (currentLocation == "US-29" and index == 0):
           wizard.mana -= 1
-          gameText = "You guys were actually barely on the interchange when you turned it into spaghetti, so y'all are stuck in a HUGE pile of spaghetti that WILL take multiple days to clean up, YOU LOSE."
+          gameText = "You guys were actually barely on the interchange \nwhen you turned it into spaghetti, \nso y'all are stuck in a HUGE pile of spaghetti that WILL take multiple days to clean up,\n YOU LOSE."
           choiceText = ("Exit",)
         elif (currentLocation == "US-29" and index == 1):
           wizard.hp -= 1
