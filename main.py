@@ -185,14 +185,21 @@ you miss THE Convention altogether. YOU LOSE."""
     elif (currentLocation == "Gwinnett Place Mall" and index == 1):
       currentLocation = "Bus Stop"
       index = 0
-      gameText = "You wait at the bus stop and get on a bus "
-      choiceText = (" A student from Emory hears about your journey\n"
-      "and is so impressed by your magic show he offers to give you\n"
-      "a ride to THE Convention and you get a hat (hat gives\n +1 mana but the player doesn't know that)", " a student from Emory hears about your journey and\n"
-      "is so impressed by your magic show he offers\n"
-      "to give you a ride to THE Convention and you get\n"
-      "a hat (hat gives +1 mana but the player doesn't know that)")
-    
+      gameText = "You wait at the bus stop and get on an Xpress ATL\nbus that takes you to Emory. At Emory, you\nperform a magic show for the students there."
+      choiceText = (" An impressed Emory student offers a ride to\nTHE Convention and a hat",)
+
+      if (currentLocation == "Bus Stop" and index == 0):
+        night = random.randint(0, 100)
+        if (night < 50):
+          currentLocation = "Emory Day"
+        else:
+          currentLocation = "Emory Night"
+
+        index = 0
+        gameText = "You get pulled over by the police and are forced to ditch the car outershell."
+        choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
+
+
     elif (currentLocation == "Bus Stop" and index == 0):
       currentLocation = ""
       index = 0
