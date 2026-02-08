@@ -185,6 +185,12 @@ you miss THE Convention altogether. YOU LOSE."""
       "is so impressed by your magic show he offers\n"
       "to give you a ride to THE Convention and you get\n"
       "a hat (hat gives +1 mana but the player doesn't know that)")
+    
+    elif (currentLocation == "Bus Stop" and index == 0):
+      currentLocation = ""
+      index = 0
+      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
+      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
 
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
