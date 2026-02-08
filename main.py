@@ -66,7 +66,7 @@ while running:
 appeared in the modern world and are on a 
 journey to reach THE Convention in the Lost City 
 of Atlanta. Ahead of you lie 2 choices.""")
-      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\n"
+      choiceText = ("Use all mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\n"
       "Hartsfield-Jackson International Airport", "Walk all the way to the AMC Theatre in Bethlehem")
 
     elif (currentLocation == "home" and index == 1):
@@ -135,8 +135,8 @@ you miss THE Convention altogether. YOU LOSE."""
       else:
         currentLocation = "Gwinnett Place Mall"
         index = 0
-        gameText = "You have reached the (now abandoned) Gwinnett Place Mall"
-        choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
+        gameText = ("You have reached the (now abandoned)\nGwinnett Place Mall")
+        choiceText = ("Use all of your remaining mana and reduce\nHP to 1 to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
 
     elif (currentLocation == "Gwinnett Place Mall" and index == 0):
       currentLocation = "airport"
@@ -146,41 +146,6 @@ you miss THE Convention altogether. YOU LOSE."""
       gameText = ("""You have teleported into Atlanta's Hartsfield-Jackson
 International Airport.""")
       choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
-
-      if (currentLocation == "airport" and index == 0):
-        day = random.randint(0, 100)
-        if (day < 10):
-          currentLocation = "GWCC Day"
-        else:
-          currentLocation = "GWCC Night"
-        index = 0
-        traffic = random.randint(0, 100)
-        if (traffic < 45):
-          gameText = """You drive to THE Convention using inner roads
-and make it to THE Convention within 20 minutes 
-and have a great time. YOU WIN!"""
-          choiceText = ("Exit",)
-        else:
-          currentLocation = "Traffic"
-          gameText = """You take an exit because the inner roads to the
-convention center are blocked off, but the route
-gets you SO STUCK in I-75/I-85 merger traffic that
-you miss THE Convention altogether. YOU LOSE."""
-          choiceText = ("Exit",)
-
-      elif (currentLocation == "airport" and index == 1):
-        index = 0
-        night = random.randint(0, 100)
-
-        if (night < 5):
-          currentLocation = "GWCC Day"
-          gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
-          choiceText = ("Exit",)
-
-        else:
-          currentLocation = "Dark Alley"
-          gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
-          choiceText = ("Exit",)
 
     elif (currentLocation == "Gwinnett Place Mall" and index == 1):
       currentLocation = "Dacula"
@@ -208,7 +173,7 @@ to give you a ride to THE Convention""",)
       wizard.mana = 4
       currentLocation = "US-29"
       index = 0
-      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
+      gameText = "You get pulled over by the police and\nare forced to ditch the car outershell."
       choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
 
     elif (currentLocation == "US-29" and index == 0):
@@ -233,8 +198,8 @@ to give you a ride to THE Convention""",)
       hh = random.randint(0, 100)
       if (hh < 33):
         currentLocation = "Spaghetti Junction"
-        gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
-        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 50 HP for the guy to take you to the GWCC")
+        gameText = "A stranger picked you up! But now you guys are\ngetting close to the Tom Moreland Interchange\nand traffic's getting bad."
+        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland\nInterchange into actual spaghetti", "Offer 50 HP for the guy to take\nyou to the GWCC")
       else:
         currentLocation = "Dark Alley"
         gameText = """No one wanted to pick you up, so you 
