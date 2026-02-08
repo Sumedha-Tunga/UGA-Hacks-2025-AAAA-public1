@@ -220,16 +220,17 @@ you miss THE Convention altogether. YOU LOSE."""
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
+      currentLocation = "US-29" 
       hh = random.randint(0, 100)
       if (hh <= 33):
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
-        if (currentLocation == "" and index == 0):
+        if (currentLocation == "US-29" and index == 0):
           wizard.mana -= 1
           gameText = "You guys were actually barely on the interchange when you turned it into spaghetti, so y'all are stuck in a HUGE pile of spaghetti that WILL take multiple days to clean up, YOU LOSE."
           choiceText = ("Exit",)
-        elif (currentLocation == "" and index == 1):
+        elif (currentLocation == "US-29" and index == 1):
           wizard.hp -= 1
           nice = random.randint(0, 100)
 
