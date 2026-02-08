@@ -227,7 +227,6 @@ to give you a ride to THE Convention""",)
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
-      currentLocation = "US-29" 
       index = 0
       # hh = random.randint(0, 100)
       hh = 2
