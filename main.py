@@ -223,7 +223,7 @@ to give you a ride to THE Convention""",)
       else:
         currentLocation = "Miami Beach Convention Center"
         index = 0
-        gameText = "The driver misunderstands you thinking you said Agartala instead of Atlanta and takes you to Miami YOU LOSE"
+        gameText = "The driver misunderstands you thinking you said\nAgartala instead of Atlanta and takes you to Miami YOU LOSE"
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
