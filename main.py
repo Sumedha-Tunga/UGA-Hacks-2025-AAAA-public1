@@ -237,13 +237,13 @@ to give you a ride to THE Convention""",)
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
-        if (currentLocation == "US-29" and index == 0):
+        if (currentLocation == "Spaghetti Junction" and index == 0):
           currentLocation = "auto.png"
           index = 0
           wizard.mana -= 1
           gameText = "You guys were actually barely on the interchange \nwhen you turned it into spaghetti, \nso y'all are stuck in a HUGE pile of spaghetti that \nWILL take multiple days to clean up, YOU LOSE."
           choiceText = ("Exit",)
-        elif (currentLocation == "US-29" and index == 1):
+        elif (currentLocation == "Spaghetti Junction" and index == 1):
           index = 0
           wizard.hp -= 1
           nice = random.randint(0, 100)
