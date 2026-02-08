@@ -198,7 +198,7 @@ you miss THE Convention altogether. YOU LOSE."""
 
     elif (currentLocation == "amc" and index == 2):
       hh = random.randint(0, 100)
-      if (hh < 33):
+      if (hh <= 33):
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
@@ -210,7 +210,8 @@ you miss THE Convention altogether. YOU LOSE."""
           wizard.hp -= 1
           nice = random.randint(0, 100)
 
-          if (nice < 50):
+          if (nice <= 50):
+            currentLocation = "The Convention"
             gameText = "The stranger accepts your HP and agrees to take you all they way to THE Convention, but you guys are so stuck in traffic that you only manage to make it to THE Convention for the last 20 minutes of it, very disappointing win."
             choiceText = ("Exit",)
 
