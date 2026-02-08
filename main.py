@@ -199,19 +199,6 @@ you miss THE Convention altogether. YOU LOSE."""
         gameText = "You get pulled over by the police and are forced to ditch the car outershell."
         choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
 
-
-    elif (currentLocation == "Bus Stop" and index == 0):
-      currentLocation = ""
-      index = 0
-      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
-      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
-    
-    elif (currentLocation == "Bus Stop" and index == 1):
-      currentLocation = ""
-      index = 0
-      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
-      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
-
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
