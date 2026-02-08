@@ -115,12 +115,22 @@ while running:
         gameText = "You have reached the (now abandoned) Gwinnett Place Mall"
         choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
     elif (currentLocation == "Gwinnett Place Mall" and index == 0):
-      dayNight = random.randint(0, 100)
-      if (dayNight)
       currentLocation = "airport2"
       index = 0
-      gameText = "You reach the airport"
-      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
+      gameText = "You have teleported into Atlanta's Hartsfield-Jackson\nInternational Airport."
+      choiceText = ("Get a car","Walk all the way to the GWCC")
+    elif (currentLocation == "airport2" and index == 0):
+      inner = random.randint(0, 100)
+      if (inner <= 10):
+        currentLocation = "The Convention"
+        index = 0
+        gameText = "You make it to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+        choiceText = ("Exit",)
+      else:
+        currentLocation = "Traffic"
+        index = 0
+        gameText = "You make it to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+        choiceText = ("Exit",)
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
@@ -143,6 +153,8 @@ while running:
       gameText = ""
       choiceText = ""
     elif (currentLocation == "Miami" and index == 0):
+      running = False
+    elif (currentLocation == "Traffic" and index == 0):
       running = False
     elif (currentLocation == "The Convention" and index == 0):
       running = False
