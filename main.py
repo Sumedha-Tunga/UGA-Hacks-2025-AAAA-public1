@@ -81,16 +81,20 @@ while running:
       choiceText = ("Use 3 Mana to teleport to the Gwinett Palace Mall", "Use 1 Mana to spawn in 3 friends and a car outer shell with a valid GA license plate on it", 
                     "Hitchhike down US-29 until Tom-Moreland Interchange (i-285,i-85)")
     elif (currentLocation == "amc" and index == 0):
+      currentLocation = "Starcourt Mall"
+      index = 0
+      gameText = "You have an excellent time at the mall, however you miss the convention"
+      choiceText = ("Exit")
+      currentLocation = "Gwinnett Place Mall"
+      index = 0
+      gameText = ""
+      choiceText = ""
+    elif (currentLocation == "amc" and index == 1):
       currentLocation = ""
       index = 0
       gameText = ""
       choiceText = ""
-    elif (currentLocation == "amc" and index == 0):
-      currentLocation = ""
-      index = 0
-      gameText = ""
-      choiceText = ""
-    elif (currentLocation == "amc" and index == 0):
+    elif (currentLocation == "amc" and index == 2):
       currentLocation = ""
       index = 0
       gameText = ""
