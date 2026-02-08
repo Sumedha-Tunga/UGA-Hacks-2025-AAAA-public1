@@ -249,7 +249,7 @@ to give you a ride to THE Convention""",)
             choiceText = ("Exit",)
 
       else:
-        currentLocation = "The Dark Alley"
+        currentLocation = "Dark Alley"
         gameText = """No one wanted to pick you up, so you 
 get stranded at the AMC Bethlehem, 
 YOU LOSE."""
