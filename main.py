@@ -230,7 +230,6 @@ to give you a ride to THE Convention""",)
       mall = random.randint(0, 100)
       print(currentLocation, index)
       hh = random.randint(0, 100)
-      hh = 2
       if (hh < 33):
         currentLocation = "Spaghetti Junction"
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
