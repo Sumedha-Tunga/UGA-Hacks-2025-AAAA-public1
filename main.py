@@ -227,11 +227,11 @@ to give you a ride to THE Convention""",)
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
-      index = 0
+      mall = random.randint(0, 100)
+      print(currentLocation, index)
       hh = random.randint(0, 100)
       if (hh < 33):
         currentLocation = "Spaghetti Junction"
-        index = 0
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
 
@@ -239,10 +239,10 @@ to give you a ride to THE Convention""",)
           currentLocation = "Dark Alley"
           index = 0
           wizard.mana -= 1
+          print(currentLocation, index)
           gameText = "You guys were actually barely on the interchange \nwhen you turned it into spaghetti, \nso y'all are stuck in a HUGE pile of spaghetti that \nWILL take multiple days to clean up, YOU LOSE."
           choiceText = ("Exit",)
         elif (currentLocation == "Spaghetti Junction" and index == 1):
-          index = 0
           wizard.hp -= 1
           nice = random.randint(0, 100)
 
@@ -318,7 +318,7 @@ YOU LOSE."""
   screen.blit(resizedWizard, wizardBox.topleft)
   # Stat box
   if (currentLocation == "home"):
-    wizard.mana = 5;
+    wizard.mana = 5
     wizard.hat = False
     wizard.hp = 100
   else:
