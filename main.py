@@ -186,7 +186,7 @@ you miss THE Convention altogether. YOU LOSE."""
       currentLocation = "Bus Stop"
       index = 0
       gameText = "You wait at the bus stop and get on a bus "
-      choiceText = (" a student from Emory hears about your journey\n"
+      choiceText = (" A student from Emory hears about your journey\n"
       "and is so impressed by your magic show he offers to give you\n"
       "a ride to THE Convention and you get a hat (hat gives\n +1 mana but the player doesn't know that)", " a student from Emory hears about your journey and\n"
       "is so impressed by your magic show he offers\n"
