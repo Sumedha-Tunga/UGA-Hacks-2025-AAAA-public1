@@ -107,13 +107,18 @@ while running:
       if (mall <= 50):
         currentLocation = "Starcourt Mall"
         index = 0
-        gameText = "You have an excellent time at the mall, however you miss the convention"
+        gameText = "You have an excellent time at the mall, however you miss the convention. YOU LOSE"
         choiceText = ("Exit",)
       else:
         currentLocation = "Gwinnett Place Mall"
         index = 0
         gameText = "You have reached the (now abandoned) Gwinnett Place Mall"
         choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
+    elif (currentLocation == "Gwinnett Place Mall" and index == 0):
+      currentLocation = "airport2"
+      index = 0
+      gameText = "You reach the airport"
+      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
