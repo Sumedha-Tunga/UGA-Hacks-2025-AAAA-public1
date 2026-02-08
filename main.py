@@ -83,18 +83,18 @@ International Airport.""")
 
     elif (currentLocation == "airport" and index == 0):
       day = random.randint(0, 100)
-      if (day <= 5):
+      if (day < 5):
         currentLocation = "GWCC Day"
       else:
         currentLocation = "GWCC Night"
       index = 0
       traffic = random.randint(0, 100)
-      if (traffic <= 5):
+      if (traffic < 5):
         gameText = """You drive to THE Convention using inner roads
 and make it to THE Convention within 20 minutes 
 and have a great time. YOU WIN!"""
         choiceText = ("Exit",)
-      elif (traffic > 5):
+      else:
         currentLocation = "Traffic"
         gameText = """You take an exit because the inner roads to the
 convention center are blocked off, but the route
@@ -103,7 +103,6 @@ you miss THE Convention altogether. YOU LOSE."""
         choiceText = ("Exit",)
 
     elif (currentLocation == "airport" and index == 1):
-      currentLocation = "The Convention"
       index = 0
       night = random.randint(0, 100)
 
@@ -140,40 +139,48 @@ you miss THE Convention altogether. YOU LOSE."""
         choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
 
     elif (currentLocation == "Gwinnett Place Mall" and index == 0):
-      currentLocation = "airport2"
+      currentLocation = "airport"
       index = 0
-      gameText = "You have teleported into Atlanta's Hartsfield-Jackson\nInternational Airport."
-      choiceText = ("Get a car","Walk all the way to the GWCC")
+      wizard.mana = 0
+      wizard.hp = 1
+      gameText = ("""You have teleported into Atlanta's Hartsfield-Jackson
+International Airport.""")
+      choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
 
-    elif (currentLocation == "airport2" and index == 0):
-      inner = random.randint(0, 100)
-
-      if (inner <= 10):
-        currentLocation = "The Convention"
+      if (currentLocation == "airport" and index == 0):
+        day = random.randint(0, 100)
+        if (day < 10):
+          currentLocation = "GWCC Day"
+        else:
+          currentLocation = "GWCC Night"
         index = 0
-        gameText = "You make it to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
-        choiceText = ("Exit",)
+        traffic = random.randint(0, 100)
+        if (traffic < 45):
+          gameText = """You drive to THE Convention using inner roads
+and make it to THE Convention within 20 minutes 
+and have a great time. YOU WIN!"""
+          choiceText = ("Exit",)
+        else:
+          currentLocation = "Traffic"
+          gameText = """You take an exit because the inner roads to the
+convention center are blocked off, but the route
+gets you SO STUCK in I-75/I-85 merger traffic that
+you miss THE Convention altogether. YOU LOSE."""
+          choiceText = ("Exit",)
 
-      else:
-        currentLocation = "Traffic"
+      elif (currentLocation == "airport" and index == 1):
         index = 0
-        gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
-        "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
-        choiceText = ("Exit",)
-    elif (currentLocation == "airport2" and index == 1):
-      dayNight = random.randint(0, 100)
+        night = random.randint(0, 100)
 
-      if (dayNight <= 45):
-        currentLocation = "The Convention"
-        index = 0
-        gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
-        choiceText = ("Exit",)
+        if (night < 5):
+          currentLocation = "GWCC Day"
+          gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+          choiceText = ("Exit",)
 
-      else:
-        currentLocation = "Dark Alley"
-        index = 0
-        gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
-        choiceText = ("Exit",)
+        else:
+          currentLocation = "Dark Alley"
+          gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
+          choiceText = ("Exit",)
 
     elif (currentLocation == "Gwinnett Place Mall" and index == 1):
       currentLocation = "Bus Stop"
