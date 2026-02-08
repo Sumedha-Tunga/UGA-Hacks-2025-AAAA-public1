@@ -90,9 +90,9 @@ of Atlanta. Ahead of you lie 2 choices.""")
       index = 0
       traffic = random.randint(0, 100)
       if (traffic < 5):
-        gameText = "You drive to THE Convention using inner roads"
-        "\nand make it to THE Convention within 20 minutes"
-        "\nand have a great time. YOU WIN!"
+        gameText = """You drive to THE Convention using inner roads
+and make it to THE Convention within 20 minutes
+and have a great time. YOU WIN!"""
         choiceText = ("Exit",)
       else:
         currentLocation = "Traffic"
