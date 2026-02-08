@@ -183,34 +183,26 @@ you miss THE Convention altogether. YOU LOSE."""
           choiceText = ("Exit",)
 
     elif (currentLocation == "Gwinnett Place Mall" and index == 1):
-      currentLocation = "Bus Stop"
+      currentLocation = "Dacula"
       index = 0
       gameText = "You wait at the bus stop and get on an Xpress ATL\nbus that takes you to Emory. At Emory, you\nperform a magic show for the students there."
-      choiceText = (" An impressed Emory student offers a ride to\nTHE Convention and a hat",)
+      choiceText = (""" A student from Emory hears about your journey and is 
+so impressed by your magic show he offers 
+to give you a ride to THE Convention""",)
 
-      if (currentLocation == "Bus Stop" and index == 0):
-        night = random.randint(0, 100)
-        if (night < 50):
-          currentLocation = "Emory Day"
-        else:
-          currentLocation = "Emory Night"
-
+      if (currentLocation == "Dacula" and index == 0):
         index = 0
-        gameText = "You get pulled over by the police and are forced to ditch the car outershell."
-        choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
 
-
-    elif (currentLocation == "Bus Stop" and index == 0):
-      currentLocation = ""
-      index = 0
-      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
-      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
-    
-    elif (currentLocation == "Bus Stop" and index == 1):
-      currentLocation = ""
-      index = 0
-      gameText = "You get pulled over by the police and are forced to ditch the car outershell."
-      choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
+        # veryTraffic = random.randint(0, 100)
+        veryTraffic = 90
+        if (veryTraffic < 75):
+          currentLocation = "GWCC Night"
+          gameText = "There is enough traffic to where you and the \nEmory kid make it to THE Convention for the last\n20 minutes of it, very disappointing win."
+          choiceText = ("Exit",)
+        else:
+          currentLocation = "GWCC Night"
+          gameText = "There is ABSOLUTELY NO TRAFFIC\nWHATSOEVER SOMEWAY SOMEHOW and\nyou guys make it to THE Convention, YOU WIN."
+          choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
