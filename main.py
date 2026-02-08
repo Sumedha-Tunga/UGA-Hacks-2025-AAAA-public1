@@ -55,54 +55,69 @@ while running:
       if event.key == pygame.K_RETURN:
         sound_effect.play()
         selected = True
+
   # Decision Tree Code Starts Here
   if selected == True:
+
     if (currentLocation == "home" and index == 0):
       currentLocation = "Sanford Stadium"
       index = 0
-      gameText = ("Hello Young Wizard, you have mysteriously\nappeared in the modern world "
-      "and are on a \njourney to reach THE Convention in the Lost City of \nAtlanta. "
-      "Ahead of you lie 2 choices.")
+      gameText = ("""Hello Young Wizard, you have mysteriously
+appeared in the modern world and are on a 
+journey to reach THE Convention in the Lost City 
+of Atlanta. Ahead of you lie 2 choices.""")
       choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\n"
       "Hartsfield-Jackson International Airport", "Walk all the way to the AMC Theatre in Bethlehem")
+
     elif (currentLocation == "home" and index == 1):
       running = False
+
     elif (currentLocation == "Sanford Stadium" and index == 0):
       currentLocation = "airport"
       index = 0
       wizard.mana = 0
       wizard.hp = 1
-      gameText = "You have flown into Atlanta's Hartsfield-Jackson\nInternational Airport."
+      gameText = ("""You have flown into Atlanta's Hartsfield-Jackson
+International Airport.""")
       choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
+
     elif (currentLocation == "airport" and index == 0):
-      # day = random.randint(0, 100)
-      # if (day <= 5):
-      #   currentLocation = "GWCC Day"
-      # else:
-      #   currentLocation = "GWCC Night"
+      day = random.randint(0, 100)
+
+      if (day <= 5):
+        currentLocation = "GWCC Day"
+      else:
+        currentLocation = "GWCC Night"
       index = 0
       traffic = random.randint(0, 100)
       if (traffic <= 5):
-        gameText = "You drive to THE Convention using inner roads\nand make it to THE Convention within 20 minutes and\n"
-        "have a great time. YOU WIN!"
+        gameText = """You drive to THE Convention using inner roads
+and make it to THE Convention within 20 minutes and
+have a great time. YOU WIN!"""
         choiceText = ("Exit",)
       elif (traffic > 5):
         currentLocation = "Traffic"
-        gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
-        "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
+        gameText = """You take an exit because the inner roads to the
+convention center are blocked off, but the route
+gets you SO STUCK in I-75/I-85 merger traffic that
+you miss THE Convention altogether. YOU LOSE."""
         choiceText = ("Exit",)
+
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
       night = random.randint(0, 100)
+
       if (night <= 5):
         currentLocation = "GWCC Day"
         gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
+
       elif (night > 5):
         currentLocation = ""
         gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
         choiceText = ("Exit",)
+
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
@@ -110,29 +125,36 @@ while running:
       choiceText = ("Use 3 Mana to teleport to the Gwinnett Place Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
       "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
       mall = random.randint(0, 100)
+
     elif (currentLocation == "amc" and index == 0):
+
       if (mall < 50):
         currentLocation = "Starcourt Mall"
         index = 0
         gameText = "You have an excellent time at the mall, however you\nmiss the convention. YOU LOSE"
         choiceText = ("Exit",)
+
       else:
         currentLocation = "Gwinnett Place Mall"
         index = 0
         gameText = "You have reached the (now abandoned) Gwinnett Place Mall"
         choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
+
     elif (currentLocation == "Gwinnett Place Mall" and index == 0):
       currentLocation = "airport2"
       index = 0
       gameText = "You have teleported into Atlanta's Hartsfield-Jackson\nInternational Airport."
       choiceText = ("Get a car","Walk all the way to the GWCC")
+
     elif (currentLocation == "airport2" and index == 0):
       inner = random.randint(0, 100)
+
       if (inner <= 10):
         currentLocation = "The Convention"
         index = 0
         gameText = "You make it to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
+
       else:
         currentLocation = "Traffic"
         index = 0
@@ -141,47 +163,58 @@ while running:
         choiceText = ("Exit",)
     elif (currentLocation == "airport2" and index == 1):
       dayNight = random.randint(0, 100)
+
       if (dayNight <= 45):
         currentLocation = "The Convention"
         index = 0
         gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
+
       else:
         currentLocation = "Dark Alley"
         index = 0
         gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
         choiceText = ("Exit",)
+
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
       gameText = "You get pulled over by the police and are forced to ditch the car outershell."
       choiceText = ("Use 1 mana to spawn in an auto-rickshaw",)
+
     elif (currentLocation == "US-29" and index == 0):
+
       if (random() > 0.75):
         currentLocation = "The Convention"
         index = 0
         gameText = "Fortunately, the driver is able to understand\nyou and you reach the convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
+
       else:
         currentLocation = "Miami"
         index = 0
         gameText = "The driver misunderstands you thinking you said Agartala instead of Atlanta and takes you to Miami YOU LOSE"
         choiceText = ("Exit",)
+
     elif (currentLocation == "amc" and index == 2):
       currentLocation = ""
       index = 0
       gameText = ""
       choiceText = ""
+
     elif (currentLocation == "Miami" and index == 0):
       running = False
+
     elif (currentLocation == "Dark Alley" and index == 0):
       running = False
     elif (currentLocation == "Traffic" and index == 0):
       running = False
       hh = random.randint(0, 100)
+
       if (hh < 33):
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
         choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
+
         if (currentLocation == "" and index == 0):
           wizard.mana -= 1
           gameText = "You guys were actually barely on the interchange when you turned it into spaghetti, so y'all are stuck in a HUGE pile of spaghetti that WILL take multiple days to clean up, YOU LOSE."
@@ -189,20 +222,26 @@ while running:
         elif (currentLocation == "" and index == 1):
           wizard.hp -= 1
           nice = random.randint(0, 100)
+
           if (nice < 50):
             gameText = "The stranger accepts your HP and agrees to take you all they way to THE Convention, but you guys are so stuck in traffic that you only manage to make it to THE Convention for the last 20 minutes of it, very disappointing win."
             choiceText = ("Exit",)
+
           else:
             gameText = "The stranger throws your hp out the window and YOU get fined for littering on the highway, but because you're broke, you end up being teleported back to Sanford Stadium, which results in you missing THE Convention, YOU LOSE."
             choiceText = ("Exit",)
-      elif (hh >= 33):
+
+      else:
         gameText = "No one wanted to pick you up, so you get stranded at the AMC Bethlehem, YOU LOSE."
         choiceText = ("Exit,")
+
     elif (currentLocation == "The Convention" and index == 0):
       running = False
+
     elif (currentLocation == "Starcourt Mall" and index == 0):
       running = False
   # Decision Tree Code Ends Here
+
   screen.fill((0,0,0))
   # Draw all relevant rectangles.
   pygame.draw.rect(screen, (220, 220, 220), textBox)

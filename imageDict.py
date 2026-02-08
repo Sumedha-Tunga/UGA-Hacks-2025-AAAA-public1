@@ -10,10 +10,11 @@ images = {
   "Atlanta Highway No Traffic": "atlhighwaynotraffic.png",
   "Miami Beach Convention Center": "miamibeachconventioncenter.png",
   "Spaghetti Junction": "spaghettijunc.png",
-  "GWCC Night": "gwcc.night",
+  "GWCC Night": "gwccnight.png",
   "Gwinnett Place Mall": "gwinnettplacemall.png",
   "Starcourt Mall": "starcourtmall.png",
   "Dacula": "dacula.png",
   "Emory Night": "emorynight.png",
-  "Emory Day": "emoryday.png"
+  "Emory Day": "emoryday.png",
+  "Traffic": "auto.png"
 }
