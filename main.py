@@ -227,6 +227,7 @@ to give you a ride to THE Convention""",)
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
+      index = 0
       mall = random.randint(0, 100)
       print(currentLocation, index)
       hh = random.randint(0, 100)
@@ -242,6 +243,7 @@ YOU LOSE."""
         choiceText = ("Exit",)
 
     elif (currentLocation == "Spaghetti Junction" and index == 0):
+      index = 0
       currentLocation = "Dark Alley"
       index = 0
       wizard.mana -= 1
@@ -250,6 +252,7 @@ YOU LOSE."""
       choiceText = ("Exit",)
 
     elif (currentLocation == "Spaghetti Junction" and index == 1):
+      index = 0
       wizard.hp -= 50
       currentLocation = "GWCC Night"
       index = 0
