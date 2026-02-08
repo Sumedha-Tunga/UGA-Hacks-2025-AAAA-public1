@@ -182,6 +182,17 @@ you miss THE Convention altogether. YOU LOSE."""
           gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
           choiceText = ("Exit",)
 
+    elif (currentLocation == "Gwinnett Place Mall" and index == 1):
+      currentLocation = "Bus Stop"
+      index = 0
+      gameText = "You wait at the bus stop and get on a bus "
+      choiceText = (" a student from Emory hears about your journey\n"
+      "and is so impressed by your magic show he offers to give you\n"
+      "a ride to THE Convention and you get a hat (hat gives\n +1 mana but the player doesn't know that)", " a student from Emory hears about your journey and\n"
+      "is so impressed by your magic show he offers\n"
+      "to give you a ride to THE Convention and you get\n"
+      "a hat (hat gives +1 mana but the player doesn't know that)")
+
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
