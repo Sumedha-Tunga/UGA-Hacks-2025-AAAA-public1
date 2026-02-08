@@ -5,9 +5,10 @@ import imageDict
 import wizard
 from pygame.locals import *
 pygame.init()
-# Set up and start music
+# Set up and start music and button press sound
 pygame.mixer.music.load("atlanta.mp3")
 pygame.mixer.music.play(-1)
+sound_effect = pygame.mixer.Sound("button.mp3")
 # Set up pygame variables and display elements
 font = pygame.font.Font(None, 40)
 screen = pygame.display.set_mode((720, 720))
@@ -43,12 +44,15 @@ while running:
       running = False
     if event.type == pygame.KEYDOWN:
       if event.key == pygame.K_UP:
+        sound_effect.play()
         if index > 0:
           index -= 1
       if event.key == pygame.K_DOWN:
+        sound_effect.play()
         if index < len(choiceText) - 1:
           index += 1
       if event.key == pygame.K_RETURN:
+        sound_effect.play()
         selected = True
   # Decision Tree Code Starts Here
   if selected == True:
