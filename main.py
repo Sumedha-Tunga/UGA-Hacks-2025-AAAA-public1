@@ -93,7 +93,7 @@ while running:
       if (dayNight <= 5):
         gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
-      elif (dayNight > 95):
+      elif (dayNight > 5):
         gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
         choiceText = ("Exit",)
     elif (currentLocation == "Sanford Stadium" and index == 1):
