@@ -112,7 +112,7 @@ while running:
         currentLocation = "Gwinnett Place Mall"
         index = 0
         gameText = "You have reached the Gwinnett Place Mall"
-        choiceText = ("Exit",)
+        choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
@@ -134,6 +134,8 @@ while running:
       index = 0
       gameText = ""
       choiceText = ""
+    elif (currentLocation == "Miami" and index == 0):
+      running = False
     elif (currentLocation == "The Convention" and index == 0):
       running = False
     elif (currentLocation == "Starcourt Mall" and index == 0):
