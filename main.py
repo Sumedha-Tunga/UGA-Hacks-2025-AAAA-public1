@@ -117,8 +117,6 @@ you miss THE Convention altogether. YOU LOSE."""
         currentLocation = "back alley"
         gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
         choiceText = ("Exit",)
-        if (currentLocation == "back alley" and index == 0):
-          running = False
 
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
@@ -235,6 +233,8 @@ YOU LOSE."""
     elif (currentLocation == "The Convention" and index == 0):
       running = False
     elif (currentLocation == "Starcourt Mall" and index == 0):
+      running = False
+    elif (currentLocation == "back alley" and index == 0):
       running = False
   # Decision Tree Code Ends Here
 
