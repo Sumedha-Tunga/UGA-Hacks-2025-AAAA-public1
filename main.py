@@ -102,8 +102,9 @@ while running:
       gameText = "You watch a Harry Potter movie and are deeply\ndissapointed at humans' knowledge of wizard\nhistory."
       choiceText = ("Use 3 Mana to teleport to the Gwinnett Place Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
       "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
+      mall = random.randint(0, 100)
     elif (currentLocation == "amc" and index == 0):
-      if (random() > 0.7):
+      if (mall <= 50):
         currentLocation = "Starcourt Mall"
         index = 0
         gameText = "You have an excellent time at the mall, however you miss the convention"
@@ -111,7 +112,7 @@ while running:
       else:
         currentLocation = "Gwinnett Place Mall"
         index = 0
-        gameText = "You have reached the Gwinnett Place Mall"
+        gameText = "You have reached the (now abandoned) Gwinnett Place Mall"
         choiceText = ("Use 1 mana to teleport to the ATL airport","Walk to an xpress atl bus stop in Dacula, Georgia")
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"

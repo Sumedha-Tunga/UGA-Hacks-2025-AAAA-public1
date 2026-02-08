@@ -1,7 +1,7 @@
 sanford stadium (start screen)
 --> make choice,
 
-    --> magic choice: use all mana and knock hp down to 1 health to go to Ben Epps Airport (Athens Airport) and fly a plane from there to
+[x] --> magic choice: use all mana and knock hp down to 1 health to go to Ben Epps Airport (Athens Airport) and fly a plane from there to
         Hartsfield-Jackson
         --> rng, either it's day (5% chance) or night (95% chance) when u land in ATL; make choice,
             --> non-magic choice: get a car (it may be faster)
@@ -12,10 +12,10 @@ sanford stadium (start screen)
                 --> if day, u make it to the GWCC for THE Convention (win), if night, u head off in the complete opposite direction
                     bc u don't hv a gps to tell u not to and u don't make it to THE convention (lose)
 
-    --> non-magic choice: walk all the way to tne AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie,
+[] --> non-magic choice: walk all the way to tne AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie,
         rng amt of health loss (can't go under 5 hp); make choice,
         --> magic choice: use 3 mana to teleport to the Gwinnett Place Mall
-            --> rng, either u teleport to the (now abandoned) Gwinnett Place Mall, or you teleport to Starcourt Mall (lose) and have a
+            --> rng, either u teleport to the (now abandoned) Gwinnett Place Mall (50% chance), or you teleport to Starcourt Mall (50% chance) (lose) and have a
                 splendid time but miss THE Convention
                 and get stuck in a completely different dimension/timeline (here's some Gwinnett mall Pics I could find:
                 https://www.ajc.com/news/local/flashback-photos-gwinnett-place-through-the-years/urvuqpUnwJc3OT5pQ8fXxM/)
