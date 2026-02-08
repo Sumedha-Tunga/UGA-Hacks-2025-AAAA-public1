@@ -227,6 +227,7 @@ to give you a ride to THE Convention""",)
         choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 2):
+      index = 2
       mall = random.randint(0, 100)
       print(currentLocation, index)
       hh = random.randint(0, 100)
