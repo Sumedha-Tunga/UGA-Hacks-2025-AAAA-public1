@@ -133,6 +133,18 @@ while running:
         gameText = "You take an exit because the inner roads to the\nconvention center are blocked off, but the route\n"
         "gets you SO STUCK in I-75/I-85 merger traffic that\nyou miss THE Convention altogether. YOU LOSE."
         choiceText = ("Exit",)
+    elif (currentLocation == "airport2" and index == 1):
+      dayNight = random.randint(0, 100)
+      if (dayNight <= 45):
+        currentLocation = "The Convention"
+        index = 0
+        gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
+        choiceText = ("Exit",)
+      else:
+        currentLocation = "Dark Alley"
+        index = 0
+        gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
+        choiceText = ("Exit",)
     elif (currentLocation == "amc" and index == 1):
       currentLocation = "US-29"
       index = 0
@@ -155,6 +167,8 @@ while running:
       gameText = ""
       choiceText = ""
     elif (currentLocation == "Miami" and index == 0):
+      running = False
+    elif (currentLocation == "Dark Alley" and index == 0):
       running = False
     elif (currentLocation == "Traffic" and index == 0):
       running = False
