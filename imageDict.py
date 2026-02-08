@@ -13,5 +13,6 @@ images = {
   "GWCC Night": "gwcc.night",
   "Gwinnett Place Mall": "gwinnettplacemall.png",
   "Starcourt Mall": "starcourtmall.png",
-  "Dacula": "dacula.png"
+  "Dacula": "dacula.png",
+  "Emory Night": "emorynight.png"
 }
