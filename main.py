@@ -75,7 +75,11 @@ while running:
       gameText = "You have flown into Atlanta's Hartsfield-Jackson\nInternational Airport."
       choiceText = ("Take a car to THE Convention", "Walk all the way to the GWCC")
     elif (currentLocation == "airport" and index == 0):
-      currentLocation = "The Convention"
+      # day = random.randint(0, 100)
+      # if (day <= 5):
+      #   currentLocation = "GWCC Day"
+      # else:
+      #   currentLocation = "GWCC Night"
       index = 0
       traffic = random.randint(0, 100)
       if (traffic <= 5):
@@ -90,11 +94,13 @@ while running:
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
-      dayNight = random.randint(0, 100)
-      if (dayNight <= 5):
+      night = random.randint(0, 100)
+      if (night <= 5):
+        currentLocation = "GWCC Day"
         gameText = "You walk to THE Convention and have an amazing\ntime before heading back to your world. YOU WIN!"
         choiceText = ("Exit",)
-      elif (dayNight > 5):
+      elif (night > 5):
+        currentLocation = ""
         gameText = "You head off in the wrong direction because your\nmap was upside down and it was dark out,\nmaking you miss THE Convention. YOU LOSE!"
         choiceText = ("Exit",)
     elif (currentLocation == "Sanford Stadium" and index == 1):
@@ -105,7 +111,7 @@ while running:
       "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
       mall = random.randint(0, 100)
     elif (currentLocation == "amc" and index == 0):
-      if (mall <= 50):
+      if (mall < 50):
         currentLocation = "Starcourt Mall"
         index = 0
         gameText = "You have an excellent time at the mall, however you\nmiss the convention. YOU LOSE"
@@ -172,6 +178,26 @@ while running:
       running = False
     elif (currentLocation == "Traffic" and index == 0):
       running = False
+      hh = random.randint(0, 100)
+      if (hh < 33):
+        gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
+        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
+        if (currentLocation == "" and index == 0):
+          wizard.mana -= 1
+          gameText = "You guys were actually barely on the interchange when you turned it into spaghetti, so y'all are stuck in a HUGE pile of spaghetti that WILL take multiple days to clean up, YOU LOSE."
+          choiceText = ("Exit",)
+        elif (currentLocation == "" and index == 1):
+          wizard.hp -= 1
+          nice = random.randint(0, 100)
+          if (nice < 50):
+            gameText = "The stranger accepts your HP and agrees to take you all they way to THE Convention, but you guys are so stuck in traffic that you only manage to make it to THE Convention for the last 20 minutes of it, very disappointing win."
+            choiceText = ("Exit",)
+          else:
+            gameText = "The stranger throws your hp out the window and YOU get fined for littering on the highway, but because you're broke, you end up being teleported back to Sanford Stadium, which results in you missing THE Convention, YOU LOSE."
+            choiceText = ("Exit",)
+      elif (hh >= 33):
+        gameText = "No one wanted to pick you up, so you get stranded at the AMC Bethlehem, YOU LOSE."
+        choiceText = ("Exit,")
     elif (currentLocation == "The Convention" and index == 0):
       running = False
     elif (currentLocation == "Starcourt Mall" and index == 0):

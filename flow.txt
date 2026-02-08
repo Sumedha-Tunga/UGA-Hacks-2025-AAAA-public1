@@ -12,7 +12,7 @@ sanford stadium (start screen)
                 --> if day, u make it to the GWCC for THE Convention (win), if night, u head off in the complete opposite direction
                     bc u don't hv a gps to tell u not to and u don't make it to THE convention (lose)
 
-[] --> non-magic choice: walk all the way to tne AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie,
+[] --> non-magic choice: walk all the way to the AMC Theatre in Bethlehem, GA and watch a Harry Potter Movie,
         rng amt of health loss (can't go under 5 hp); make choice,
         --> magic choice: use 3 mana to teleport to the Gwinnett Place Mall
             --> rng, either u teleport to the (now abandoned) Gwinnett Place Mall (50% chance), or you teleport to Starcourt Mall (50% chance) (lose) and have a
@@ -51,9 +51,9 @@ sanford stadium (start screen)
                 --> rng, either the rickshaw driver understands that you meant Atlanta and not Agartala and takes y'all directly to THE Convention (25% chance) (win) or
                     the driver takes you and your friends to Miami where y'all just attend a convention (75% chance) (lose)
 
-        --> non-magic choice: hitchhike down US-29 until the tom moreland interchange (i-285/i-85), rng success in hitchhiking either ur successful in it (33% chance), or ur stranded in
+    [x] --> non-magic choice: hitchhike down US-29 until the tom moreland interchange (i-285/i-85), rng success in hitchhiking either ur successful in it (33% chance), or ur stranded in
             Bethlehem/literally anywhere in Gwinnett for so long you don't make it to THE Convention (67% chance) (lose)
-            --> magic choice: use 1 mana to turn the entirety of the tom moreland interchange into actual spaghetti RIGHT before the vehicle you're in gets there
+        [x] --> magic choice: use 1 mana to turn the entirety of the tom moreland interchange into actual spaghetti RIGHT before the vehicle you're in gets there
                 --> oh wait u guys were on the interchange when u turned it into spaghetti so y'all're stuck in a HUGE pile of spaghetti that WILL take multiple days to clean up (lose)
             --> non-magic choice: offer 1 hp for the guy to take you to the GWCC, driver takes the hp
                 --> rng, either he accepts the hp and takes u to the GWCC but y'all get stuck in tom moreland interchange traffic for so
