@@ -5,6 +5,9 @@ import imageDict
 import wizard
 from pygame.locals import *
 pygame.init()
+# Set up and start music
+pygame.mixer.music.load("atlanta.mp3")
+pygame.mixer.music.play(-1)
 # Set up pygame variables and display elements
 font = pygame.font.Font(None, 40)
 screen = pygame.display.set_mode((720, 720))
