@@ -246,7 +246,7 @@ you miss THE Convention altogether. YOU LOSE."""
         gameText = """No one wanted to pick you up, so you 
 get stranded at the AMC Bethlehem, 
 YOU LOSE."""
-        choiceText = ("Exit,")
+        choiceText = ("Exit",)
 
     elif (currentLocation == "Miami" and index == 0):
       running = False
