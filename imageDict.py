@@ -10,5 +10,6 @@ images = {
   "Atlanta Highway No Traffic": "atlhighwaynotraffic.png",
   "Miami Beach Convention Center": "miamibeachconventioncenter.png",
   "Spaghetti Junction": "spaghettijunc.png",
-  "GWCC Night": "gwcc.night"
+  "GWCC Night": "gwcc.night",
+  "Gwinnett Place Mall": "gwinnettplacemall.png"
 }
