@@ -62,8 +62,8 @@ while running:
       gameText = ("Hello Young Wizard, you have mysteriously appeared in the modern world\n"
       "and are on a journey to reach The Convention in the Lost City of Atlanta\n"
       "Ahead of you are 2 choices, which would you like to choose")
-      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to Athen's Ben Epps\nAirport to fly a plane to Atlanta's Hartsfield-Jackson International Airport",
-      "Walk all the way to the AMC Theatre in Bethlehem, GA")
+      choiceText = ("Use 5 mana and reduce HP to 1 to teleport to\nAthen's Ben Epps Airport to fly a plane to Atlanta's\nHartsfield-Jackson International Airport",
+      "Walk all the way to the AMC Theatre in Bethlehem")
     elif (currentLocation == "home" and index == 1):
       running = False
     elif (currentLocation == "Sanford Stadium" and index == 0):
@@ -79,15 +79,15 @@ while running:
       traffic = random.randint(0, 100)
       if (traffic <= 5):
         gameText = "You drive to the convention using inner roads and make it to THE Convention in 20 minutes and have a great time. YOU WIN!"
-        choiceText = ("Exit")
+        choiceText = ("Exit",)
       elif (traffic > 5):
         gameText = "You take an exit because the inner roads to the convention center are blocked off, but the route you take gets you SO STUCK in I-75/I-85 merger traffic that you miss THE Convention altogether. YOU LOSE."
-        choiceText = ("Exit")
+        choiceText = ("Exit",)
     elif (currentLocation == "airport" and index == 1):
       currentLocation = "The Convention"
       index = 0
       gameText = "You walk to the convention and have an amazing time before heading back to your world. YOU WIN!"
-      choiceText = ("Exit")
+      choiceText = ("Exit",)
     elif (currentLocation == "Sanford Stadium" and index == 1):
       currentLocation = "amc"
       index = 0
@@ -111,14 +111,14 @@ while running:
   pygame.draw.rect(screen, (255, 255, 255), imageBox, 2)
   pygame.draw.rect(screen, (255, 255, 255), decisionBox, 2)
   # Handle text newlines. Render text.
-  lines = gameText.split('\n')
+  lines = gameText.splitlines() or [gameText]
   for i, line in enumerate(lines):
     gameTextSurface = font.render(line, True, (0, 0, 0))
     screen.blit(gameTextSurface, (textBox.x + 10, textBox.y + 10 + i * font.get_height()))
   y_offset = 0
-for i, choice in enumerate(choiceText):
-  sublines = choice.split("\n")
-  for j, sub in enumerate(sublines):
+  for i, choice in enumerate(choiceText):
+    sublines = choice.splitlines() or [choice]
+    for j, sub in enumerate(sublines):
       color = (0, 0, 0) if i == index else (100, 100, 100)
       prefix = "> " if i == index and j == 0 else "  "
       surface = font.render(prefix + sub, True, color)
