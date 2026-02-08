@@ -8,7 +8,7 @@ images = {
   "GWCC Day": "gwcc.png",
   "Emory Student": "emorystudent.jpg",
   "Atlanta Highway No Traffic": "atlhighwaynotraffic.png",
-  "Miami Beach Convention Center": "miamibeachconventioncenter.png",
+  "Miami": "miamibeachconventioncenter.png",
   "Spaghetti Junction": "spaghettijunc.png",
   "GWCC Night": "gwccnight.png",
   "Gwinnett Place Mall": "gwinnettplacemall.png",
