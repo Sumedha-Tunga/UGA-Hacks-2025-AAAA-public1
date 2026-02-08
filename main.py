@@ -85,6 +85,16 @@ while running:
       index = 0
       gameText = ""
       choiceText = ""
+    elif (currentLocation == "amc" and index == 0):
+      currentLocation = ""
+      index = 0
+      gameText = ""
+      choiceText = ""
+    elif (currentLocation == "amc" and index == 0):
+      currentLocation = ""
+      index = 0
+      gameText = ""
+      choiceText = ""
     elif (currentLocation == "The Convention" and index == 0):
       running = False
   # Decision Tree Code Ends Here
