@@ -8,5 +8,6 @@ images = {
   "The Convention": "gwcc.png",
   "Emory Student": "emorystudent.jpg",
   "Atlanta Highway No Traffic": "atlhighwaynotraffic.png",
-  "Miami Beach Convention Center: "miamibeachconventioncenter.png"
+  "Miami Beach Convention Center: "miamibeachconventioncenter.png",
+  "Spaghetti Junction": "spaghettijunc"
 }
