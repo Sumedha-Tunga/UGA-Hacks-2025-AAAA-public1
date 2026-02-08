@@ -269,6 +269,8 @@ YOU LOSE."""
 
     elif (currentLocation == "Miami" and index == 0):
       running = False
+    elif (currentLocation == "Miami Beach Convention Center" and index == 0):
+      running = False
     elif (currentLocation == "Dark Alley" and index == 0):
       running = False
     elif (currentLocation == "Traffic" and index == 0):
