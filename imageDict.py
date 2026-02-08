@@ -11,5 +11,6 @@ images = {
   "Miami Beach Convention Center": "miamibeachconventioncenter.png",
   "Spaghetti Junction": "spaghettijunc.png",
   "GWCC Night": "gwcc.night",
-  "Gwinnett Place Mall": "gwinnettplacemall.png"
+  "Gwinnett Place Mall": "gwinnettplacemall.png",
+  "Starcourt Mall": "starcourtmall.png"
 }
