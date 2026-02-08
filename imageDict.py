@@ -16,5 +16,6 @@ images = {
   "Dacula": "dacula.png",
   "Emory Night": "emorynight.png",
   "Emory Day": "emoryday.png",
-  "Traffic": "auto.png"
+  "Traffic": "auto.png",
+  "back alley": "auto.png"
 }
