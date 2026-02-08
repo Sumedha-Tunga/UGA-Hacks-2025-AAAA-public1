@@ -155,19 +155,17 @@ International Airport.""")
 so impressed by your magic show he offers 
 to give you a ride to THE Convention""",)
 
-      if (currentLocation == "Dacula" and index == 0):
-        index = 0
-
-        # veryTraffic = random.randint(0, 100)
-        veryTraffic = 90
-        if (veryTraffic < 75):
-          currentLocation = "GWCC Night"
-          gameText = "There is enough traffic to where you and the \nEmory kid make it to THE Convention for the last\n20 minutes of it, very disappointing win."
-          choiceText = ("Exit",)
-        else:
-          currentLocation = "GWCC Night"
-          gameText = "There is ABSOLUTELY NO TRAFFIC\nWHATSOEVER SOMEWAY SOMEHOW and\nyou guys make it to THE Convention, YOU WIN."
-          choiceText = ("Exit",)
+    elif (currentLocation == "Dacula" and index == 0):
+      index = 0
+      veryTraffic = random.randint(0, 100)
+      if (veryTraffic < 75):
+        currentLocation = "GWCC Night"
+        gameText = "There is enough traffic to where you and the \nEmory kid make it to THE Convention for the last\n20 minutes of it, very disappointing win."
+        choiceText = ("Exit",)
+      else:
+        currentLocation = "GWCC Night"
+        gameText = "There is ABSOLUTELY NO TRAFFIC\nWHATSOEVER SOMEWAY SOMEHOW and\nyou (and your new friend) make it\nto THE Convention, YOU WIN."
+        choiceText = ("Exit",)
 
     elif (currentLocation == "amc" and index == 1):
       wizard.mana = 4
