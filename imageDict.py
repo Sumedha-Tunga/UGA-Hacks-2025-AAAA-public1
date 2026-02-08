@@ -5,11 +5,10 @@ images = {
   "Sanford Stadium": "sanford.png",
   "airport": "airportinterior.png",
   "amc": "amc.png",
-  "The Convention": "gwcc.png",
+  "GWCC Day": "gwcc.png",
   "Emory Student": "emorystudent.jpg",
   "Atlanta Highway No Traffic": "atlhighwaynotraffic.png",
   "Miami Beach Convention Center": "miamibeachconventioncenter.png",
   "Spaghetti Junction": "spaghettijunc.png",
-  "GWCC Day": "gwcc.png",
   "GWCC Night": "gwcc.night"
 }
