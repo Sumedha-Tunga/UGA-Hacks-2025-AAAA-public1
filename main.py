@@ -230,10 +230,11 @@ to give you a ride to THE Convention""",)
       mall = random.randint(0, 100)
       print(currentLocation, index)
       hh = random.randint(0, 100)
+      hh = 2
       if (hh < 33):
         currentLocation = "Spaghetti Junction"
         gameText = "A stranger picked you up! But now you guys are getting close to the Tom Moreland Interchange and traffic's getting bad."
-        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 1 HP for the guy to take you to the GWCC")
+        choiceText = ("Use 1 mana to turn the entirety of the Tom Moreland Interchange into actual spaghetti", "Offer 50 HP for the guy to take you to the GWCC")
       else:
         currentLocation = "Dark Alley"
         gameText = """No one wanted to pick you up, so you 
@@ -250,23 +251,12 @@ YOU LOSE."""
       choiceText = ("Exit",)
 
     elif (currentLocation == "Spaghetti Junction" and index == 1):
-      wizard.hp -= 1
-      nice = random.randint(0, 100)
+      wizard.hp -= 50
+      currentLocation = "GWCC Night"
+      index = 0
+      gameText = "The stranger accepts your HP and agrees to take\nyou all they way to THE Convention, but\nyou guys are so stuck in traffic that\nyou only manage to make it to THE Convention for \nhe last 20 minutes of it, very disappointing win."
+      choiceText = ("Exit",)
 
-      if (nice < 50):
-        currentLocation = "GWCC Night"
-        index = 0
-        gameText = "The stranger accepts your HP and agrees to take\nyou all they way to THE Convention, but\nyou guys are so stuck in traffic that\nyou only manage to make it to THE Convention for \nhe last 20 minutes of it, very disappointing win."
-        choiceText = ("Exit",)
-
-      else:
-        currentLocation = "Sanford Stadium"
-        index = 0
-        gameText = "The stranger throws your hp out the window and YOU get fined for littering on the highway, but because you're broke, you end up being teleported back to Sanford Stadium, which results in you missing THE Convention, YOU LOSE."
-        choiceText = ("Exit",)
-
-    elif (currentLocation == "Sanford Stadium" and index == 0):
-      running = False
     elif (currentLocation == "Miami" and index == 0):
       running = False
     elif (currentLocation == "Miami Beach Convention Center" and index == 0):
