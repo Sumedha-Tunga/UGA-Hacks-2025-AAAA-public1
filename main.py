@@ -95,19 +95,21 @@ while running:
       currentLocation = "amc"
       index = 0
       gameText = "You watch a Harry Potter movie and are deeply\ndissapointed at humans' knowledge of wizard\nhistory."
-      choiceText = ("Use 3 Mana to teleport to the Gwinett Palace Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
+      choiceText = ("Use 3 Mana to teleport to the Gwinett Place Mall", "Use 1 Mana to spawn in 3 friends and a car\n"
       "with a valid GA license plate on it", "Hitchhike down US-29 until Tom-Moreland\nInterchange (i-285,i-85)")
     elif (currentLocation == "amc" and index == 0):
-      currentLocation = "Starcourt Mall"
-      index = 0
-      gameText = "You have an excellent time at the mall, however you miss the convention"
-      choiceText = ("Exit")
-      currentLocation = "Gwinnett Place Mall"
-      index = 0
-      gameText = ""
-      choiceText = ""
+      if (random() > 0.7):
+        currentLocation = "Starcourt Mall"
+        index = 0
+        gameText = "You have an excellent time at the mall, however you miss the convention"
+        choiceText = ("Exit",)
+      else:
+        currentLocation = "Gwinnett Place Mall"
+        index = 0
+        gameText = "You have reached the Gwinnett Place Mall"
+        choiceText = ("Exit",)
     elif (currentLocation == "amc" and index == 1):
-      currentLocation = ""
+      currentLocation = "Miami"
       index = 0
       gameText = ""
       choiceText = ""
@@ -117,6 +119,8 @@ while running:
       gameText = ""
       choiceText = ""
     elif (currentLocation == "The Convention" and index == 0):
+      running = False
+    elif (currentLocation == "Starcourt Mall" and index == 0):
       running = False
   # Decision Tree Code Ends Here
   screen.fill((0,0,0))
